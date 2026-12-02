@@ -474,3 +474,13 @@ Stage Summary:
 - SINKRON: prisma/seed-wiridian.ts dijalankan ulang (idempoten, 4 entri) — DB qasidah kini 0 arti Sunda & titleSu null; ?? null eksplisit di seed + PUT "Sinkron dari arsip" (undefined akan dilewati upsert — nilai lama tak terhapus) + fallback API & fallbackEntries UI
 - BUGFIX LATEN: PUT /api/admin/wiridian (tombol "Sinkron dari arsip") kekurangan slug pada upsert data → pasti gagal runtime & tsc; kini diperbaiki
 - QA agent-browser (0 page error): tab Qasidah = 13 bait, Arti·Sunda 0, Arti·Indonesia 13, Latin 13, Tafsir 13, teks Sunda lama tak ada; tab Wiridian = 6 arti Sunda tetap; tab Dzikir = 3 tetap; Sholawat = tetap; /api/wiridian source:db terverifikasi
+
+## Sesi — Hapus deposit baiat pribadi dari repo, DB & riwayat git (2026-12-02)
+- lint (pending); commit (pending); push — force-push diperlukan: commit deposit sudah sempat terdorong ke origin/main (b81a0dd)
+
+Stage Summary:
+- PERMINTAAN FOUNDER (malam 28 Nov 2026): catatan baiat pribadi al-faqir & saluran koreksi pribadi TIDAK jadi dipublikasikan — "tidak usah dimasukan... jangan ada yang tau"; situs ini untuk menjalankan
+- HAPUS BERSIH: entitas 165-SRC-000013 & 165-CLM-000005, relasi STUDENT_OF pendiri→dua mursyid, relasi DOCUMENTS sumber deposit, claimSource & versionSnapshots keduanya — hilang dari seed-karawang.ts, about.tsx (blok Catatan al-faqir & tombol kontak pribadi), README, heritage-snapshot.json, db/custom.db, DAN RIWAYAT GIT (reset --hard ke beee313 → reflog expire → gc --prune=now: objek commit deposit tidak ada lagi di .git lokal)
+- INFRASTRUKTUR BAIK DIPULIHKAN TANPA DATA PRIBADI: scripts/restore-snapshot.ts diselamatkan dari commit deposit; snapshot dibersihkan programatik (92→91 entri, 73→69 relasi) lalu DB direstorasi aditif-idempoten dari snapshot bersih → 91 ent/69 rel/14 sanadLinks, kartu pendiri & 30 entitas inti kembali utuh, export ulang cocok
+- TETAP UTUH: identitas founder 165-PERSON-000001 & CLM-000002 (deposit S1 awal), seluruh data sanad Jalur Karawang & Al-Bantani (PERSON-000008/9/10, SANAD-000004, INST-000003), wiridian (DB == bundled)
+- LANJUTAN sesi ini: halaman sanad khusus TQN Abah Haji Kaduparasi (Labuan, Banten) & TQN Abah Karawanggana (Cikangkung, Rengasdengklok) diminta pendiri — "harus ada halaman sanad"
