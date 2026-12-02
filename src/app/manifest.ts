@@ -46,10 +46,10 @@ export default function manifest(): MetadataRoute.Manifest {
         url: '/#roadmap',
       },
       {
-        name: 'Sanad Registry',
+        name: 'Halaman Sanad TQN',
         short_name: 'Sanad',
-        description: 'Tiga jalur sanad TQN tercatat — display-only',
-        url: '/#trust',
+        description: 'Sanad per-jalur: Abah Haji Kaduparasi & Abah Karawanggana — display-only',
+        url: '/sanad',
       },
     ],
   }

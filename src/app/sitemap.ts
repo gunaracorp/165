@@ -30,6 +30,14 @@ const INDEX_PAGES: { path: string; priority: number; freq: 'daily' | 'weekly' | 
   { path: '/artikel', priority: 0.7, freq: 'weekly' },
 ]
 
+// 4) halaman sanad per-jalur (permintaan Founder, Des 2026) — statis & nyata
+const SANAD_PAGES: { path: string; priority: number; freq: 'daily' | 'weekly' | 'monthly' }[] = [
+  { path: '/sanad', priority: 0.8, freq: 'weekly' },
+  { path: '/sanad/abah-kaduparasi', priority: 0.8, freq: 'weekly' },
+  { path: '/sanad/abah-karawanggana', priority: 0.8, freq: 'weekly' },
+  { path: '/sanad/abah-anom-suryalaya', priority: 0.7, freq: 'weekly' },
+]
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date()
   const rows: MetadataRoute.Sitemap = []
@@ -54,7 +62,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })
   }
 
-  // 3) halaman entri pengetahuan — satu slug = satu URL nyata
+  // 3) halaman sanad per-jalur
+  for (const p of SANAD_PAGES) {
+    rows.push({
+      url: `${SITE_BASE}${p.path}`,
+      lastModified: now,
+      changeFrequency: p.freq,
+      priority: p.priority,
+    })
+  }
+
+  // 4) halaman entri pengetahuan — satu slug = satu URL nyata
   for (const e of ALL_PAGE_ENTRIES) {
     rows.push({
       url: `${SITE_BASE}${KIND_PATH[e.kind]}${e.slug}`,

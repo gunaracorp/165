@@ -4,7 +4,9 @@
 // How 165 knows · Evidence levels · Verification statuses · Sanad safety ·
 // Versioning · Corrections · Dispute · Contributor identity · Editorial review · AI policy
 import { Eye, FileWarning, History, Link2, Scale, ShieldCheck, Sparkles, Users } from 'lucide-react'
+import Link from 'next/link'
 import { EVIDENCE_LEVELS, VERIFICATION_STATUSES } from '@/lib/165'
+import { jalurOf, SANAD_PAGES } from '@/lib/sanad-slugs'
 import { useI18n } from '@/lib/i18n'
 import { EvidenceBadge, HonestNote, Kicker, SectionHeading, StatusBadge } from '../ui'
 import { SanadRegistry } from '../sanad-registry'
@@ -90,6 +92,37 @@ export function TrustSection({ onOpenEntity }: { onOpenEntity?: (slug: string) =
 
       {/* sanad diagram — peta gabungan tiga jalur (S1/S2/S9, display-only) */}
       <SanadDiagram />
+
+      {/* halaman sanad per-jalur (permintaan Founder, Des 2026) — halaman statis crawlable */}
+      <section aria-labelledby="sanadpages-h">
+        <Kicker>Halaman sanad per-jalur</Kicker>
+        <h2 id="sanadpages-h" className="font-display mt-1.5 text-xl font-semibold tracking-tight sm:text-2xl">
+          Sanad tiap Abah — halaman tersendiri
+        </h2>
+        <p className="text-muted-foreground mt-2 max-w-2xl text-[14px] leading-relaxed">
+          Rantai sanad tiap jalur terekam kini punya halaman statis tersendiri — dari mursyid terminal naik ke atas hingga Rasulullah ﷺ, dengan sumber dan tingkat buktinya masing-masing. Dapat dibagaskan langsung: 165.web.id/sanad.
+        </p>
+        <ul className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-3">
+          {SANAD_PAGES.map((p) => {
+            const j = jalurOf(p)
+            return (
+              <li key={p.slug}>
+                <Link
+                  href={`/sanad/${p.slug}`}
+                  className="group block h-full rounded-xl border border-border bg-card p-4 transition-colors hover:border-[var(--brass)]/60"
+                >
+                  <p className="text-[10.5px] font-bold tracking-[0.12em] text-[var(--brass)] uppercase">
+                    {j.shortName} · terminal {j.terminalRank}
+                  </p>
+                  <p className="font-display group-hover:text-[var(--brass)] mt-1.5 text-[15px] font-semibold transition-colors">{p.title}</p>
+                  <p className="text-muted-foreground mt-1 text-[12px] leading-snug">{j.region}</p>
+                  <p className="text-[var(--brass)] mt-2.5 text-[12px] font-semibold">Buka halaman →</p>
+                </Link>
+              </li>
+            )
+          })}
+        </ul>
+      </section>
 
       {/* peta dunia sanad — beta (hari ke-92): pengelompokan geografis simpul tercatat */}
       <SanadWorld />
