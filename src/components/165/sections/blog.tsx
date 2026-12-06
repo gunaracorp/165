@@ -17,7 +17,7 @@ import { Label } from '@/components/ui/label'
 import { SkeletonCard, SectionHeading } from '../ui'
 import { cn } from '@/lib/utils'
 import { useToast } from '@/hooks/use-toast'
-import { fmtDate, fmtDateTime } from '@/lib/cms'
+import { fmtDate, fmtDateTime } from '@/lib/format'
 
 type PublicPost = {
   id: string; title: string; slug: string; excerpt: string | null

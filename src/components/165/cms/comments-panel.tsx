@@ -10,7 +10,7 @@ import { Button } from '@/components/ui/button'
 import { SkeletonCard } from '../ui'
 import { cn } from '@/lib/utils'
 import { useToast } from '@/hooks/use-toast'
-import { fmtDateTime } from '@/lib/cms'
+import { fmtDateTime } from '@/lib/format'
 import type { CmsCommentRow } from './types'
 
 type Tab = 'pending' | 'approved' | 'spam' | 'trash'

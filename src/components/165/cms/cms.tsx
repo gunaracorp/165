@@ -8,8 +8,8 @@
 // ============================================================
 import { useCallback, useEffect, useState } from 'react'
 import {
-  BookMarked, BookOpen, Brain, FileText, Image as ImageIcon, Inbox, KeyRound, LayoutDashboard,
-  LayoutGrid, Lock, MessageSquare, Settings, ShieldCheck,
+  BookMarked, BookOpen, Brain, Database, FileText, Image as ImageIcon, Inbox, KeyRound, LayoutDashboard,
+  LayoutGrid, Lock, LogOut, MessageSquare, RefreshCw, Settings, ShieldCheck,
 } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
@@ -47,6 +47,11 @@ const MENU: Array<{ key: Tab; label: string; icon: React.ComponentType<{ classNa
 export function CmsSection() {
   const [checking, setChecking] = useState(true)
   const [authed, setAuthed] = useState(false)
+  // true saat sesi admin SAH tetapi backend gagal non-401 (mis. 503
+  // "database tidak terjangkau"). Layar keadaan jujur menggantikan
+  // pantulan senyap ke form login (bug: login sukses tapi dasbor
+  // tak kunjung muncul).
+  const [dbDown, setDbDown] = useState(false)
   const [tab, setTab] = useState<Tab>('dasbor')
   const [view, setView] = useState<View>({ mode: 'list' })
   const [categories, setCategories] = useState<CmsCategoryRow[]>([])
@@ -62,12 +67,20 @@ export function CmsSection() {
     setChecking(true)
     try {
       const r = await fetch('/api/cms/overview')
-      if (r.status === 401) { setAuthed(false); return }
+      // 401 = sesi memang tidak ada/tidak sah → form login.
+      if (r.status === 401) { setAuthed(false); setDbDown(false); return }
       const j = await r.json().catch(() => ({}))
       if (r.ok) {
+        setDbDown(false)
         setAuthed(true)
         setPending(j.stats?.pendingComments ?? 0)
+        return
       }
+      // Selain 401 (mis. 503 "database tidak terjangkau"): overview
+      // memeriksa sesi SEBELUM menyentuh DB, jadi cookie bisa jadi
+      // sah. Jangan diputar balik ke form login tanpa pesan —
+      // tampilkan keadaan jujur dengan tombol coba lagi.
+      setDbDown(true)
     } catch {
       setAuthed(false)
     } finally {
@@ -137,6 +150,7 @@ export function CmsSection() {
   const logout = async () => {
     await fetch('/api/admin/logout', { method: 'POST' }).catch(() => {})
     setAuthed(false)
+    setDbDown(false)
     setTab('dasbor')
     setView({ mode: 'list' })
     toast({ title: 'Anda telah keluar.' })
@@ -162,6 +176,36 @@ export function CmsSection() {
           <p className="text-muted-foreground text-[13px]">Memeriksa sesi admin…</p>
         </div>
         <SkeletonCard />
+      </div>
+    )
+  }
+
+  // ---------------- database tidak terjangkau (sesi sah) ----------------
+  if (dbDown) {
+    return (
+      <div className="mx-auto max-w-md py-6 sm:py-10">
+        <Card className="border-border/80">
+          <CardContent className="p-6 sm:p-8">
+            <div className="text-center">
+              <div className="border-[var(--brass)]/50 bg-secondary mx-auto flex size-14 items-center justify-center rounded-sm border">
+                <Database className="size-5 text-[var(--brass)]" aria-hidden />
+              </div>
+              <Kicker className="mt-4 justify-center">CMS 165 · keadaan server</Kicker>
+              <h1 className="font-display mt-1 text-2xl font-semibold tracking-tight">Database tidak terjangkau</h1>
+              <p className="text-muted-foreground mt-2 text-[13px] leading-relaxed">
+                Sesi admin kamu sah, tetapi server basis data sedang tidak dapat dihubungi sehingga dasbor CMS tidak bisa dimuat. Coba lagi beberapa saat — kalau berulang terus, jalankan situs dengan database yang aktif.
+              </p>
+            </div>
+            <div className="mt-6 grid gap-2">
+              <Button type="button" onClick={() => { void checkSession() }} className="w-full">
+                <RefreshCw className="size-4" aria-hidden /> Coba lagi
+              </Button>
+              <Button type="button" variant="outline" onClick={() => { void logout() }} className="w-full">
+                <LogOut className="size-4" aria-hidden /> Keluar
+              </Button>
+            </div>
+          </CardContent>
+        </Card>
       </div>
     )
   }
@@ -206,6 +250,7 @@ export function CmsSection() {
       </div>
     )
   }
+
 
   // ---------------- dashboard layout ----------------
   const editorOpen = view.mode === 'edit'

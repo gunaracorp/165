@@ -128,21 +128,3 @@ export function commentAllowed(ip: string): boolean {
   commentLog.set(ip, arr)
   return true
 }
-
-// ---------- formatting ----------
-export function fmtDateTime(d: Date | string | null | undefined): string {
-  if (!d) return '—'
-  const date = typeof d === 'string' ? new Date(d) : d
-  return new Intl.DateTimeFormat('id-ID', {
-    day: 'numeric', month: 'short', year: 'numeric',
-    hour: '2-digit', minute: '2-digit',
-  }).format(date)
-}
-
-export function fmtDate(d: Date | string | null | undefined): string {
-  if (!d) return '—'
-  const date = typeof d === 'string' ? new Date(d) : d
-  return new Intl.DateTimeFormat('id-ID', {
-    day: 'numeric', month: 'long', year: 'numeric',
-  }).format(date)
-}

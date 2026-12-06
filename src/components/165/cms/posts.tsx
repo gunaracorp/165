@@ -15,7 +15,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@
 import { SkeletonCard } from '../ui'
 import { cn } from '@/lib/utils'
 import { useToast } from '@/hooks/use-toast'
-import { fmtDateTime } from '@/lib/cms'
+import { fmtDateTime } from '@/lib/format'
 import type { CmsCategoryRow, CmsPostRow } from './types'
 
 type StatusTab = 'all' | 'published' | 'draft' | 'trash'

@@ -20,7 +20,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from '@/components/ui/dialog'
 import { useToast } from '@/hooks/use-toast'
 import { cn } from '@/lib/utils'
-import { fmtDateTime } from '@/lib/cms'
+import { fmtDateTime } from '@/lib/format'
 import { MediaPicker } from './media-picker'
 import type { CmsCategoryRow, CmsPostRow } from './types'
 
