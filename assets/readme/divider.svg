@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 16" width="1200" height="16" role="img" aria-label="pembatas beranimasi">
+  <defs>
+    <linearGradient id="dv" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#14503c" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#2fbd8b"/>
+      <stop offset="1" stop-color="#14503c" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="420" y1="8" x2="780" y2="8" stroke="#1c3a2f" stroke-width="1"/>
+  <rect x="-260" y="7" width="260" height="2" fill="url(#dv)">
+    <animateTransform attributeName="transform" type="translate" values="420,0;1040,0" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="600" cy="8" r="2.5" fill="#e6b866">
+    <animate attributeName="opacity" values="1;0.25;1" dur="3s" repeatCount="indefinite"/>
+  </circle>
+</svg>

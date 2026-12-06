@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="1200" height="180" role="img" aria-label="Footer beranimasi 165.web.id">
+  <defs>
+    <linearGradient id="wbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06100d"/>
+      <stop offset="1" stop-color="#0a1c15"/>
+    </linearGradient>
+    <linearGradient id="wgold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8a6a2a"/>
+      <stop offset="0.5" stop-color="#f0cf8a"/>
+      <stop offset="1" stop-color="#8a6a2a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="180" fill="url(#wbg)"/>
+
+  <text x="600" y="62" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="24" fill="url(#wgold)">Every statement carries its evidence.</text>
+  <text x="600" y="92" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="14" fill="#9fb8ac">Setiap pernyataan membawa buktinya · 165.web.id</text>
+
+  <path d="M0 118 Q75 106 150 118 T300 118 T450 118 T600 118 T750 118 T900 118 T1050 118 T1200 118 T1350 118 T1500 118 V180 H0 Z" fill="#0d2f23" opacity="0.9">
+    <animateTransform attributeName="transform" type="translate" values="0,0;-300,0" dur="7s" repeatCount="indefinite"/>
+  </path>
+  <path d="M0 130 Q75 114 150 130 T300 130 T450 130 T600 130 T750 130 T900 130 T1050 130 T1200 130 T1350 130 T1500 130 V180 H0 Z" fill="#104336" opacity="0.85">
+    <animateTransform attributeName="transform" type="translate" values="-300,0;0,0" dur="11s" repeatCount="indefinite"/>
+  </path>
+  <path d="M0 146 Q75 128 150 146 T300 146 T450 146 T600 146 T750 146 T900 146 T1050 146 T1200 146 T1350 146 T1500 146 V180 H0 Z" fill="#175444" opacity="0.9">
+    <animateTransform attributeName="transform" type="translate" values="0,0;-300,0" dur="15s" repeatCount="indefinite"/>
+  </path>
+</svg>

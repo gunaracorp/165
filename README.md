@@ -1,31 +1,41 @@
 <div align="center">
 
-# **165 — 165.web.id**
+<img src="assets/readme/banner.svg" alt="165 — 165.web.id · Platform Global Warisan Digital TQN" width="100%"/>
 
 ### Platform Global Pengetahuan, Warisan & Pelestarian Digital
-### TQN Qodiriah Naqsabandiyah
+#### Tarekat Qadiriyyah wa Naqsyabandiyah
 
 **Global Knowledge, Heritage & Digital Preservation Platform of TQN Qodiriah Naqsabandiyah**
+*Satu Sumber, Banyak Pengalaman — One Source, Many Experiences*
 
-**Satu Sumber, Banyak Pengalaman — One Source, Many Experiences**
-
-![Next.js 16](https://img.shields.io/badge/Next.js-16-111111?logo=nextdotjs&logoColor=white)
+![Next.js 16](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs&logoColor=white)
+![React 19](https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white)
 ![TypeScript 5](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
 ![Tailwind CSS 4](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)
 ![Prisma + SQLite](https://img.shields.io/badge/Prisma-SQLite-2D3748?logo=prisma&logoColor=white)
-![178 Bahasa](https://img.shields.io/badge/Bahasa-178-D97706)
-![WCAG 2.1 AA](https://img.shields.io/badge/WCAG-2.1_AA-0F8157)
+![Bun](https://img.shields.io/badge/Bun-runtime-141310?logo=bun&logoColor=white)
 
-**Domain kanonik:** `https://165.web.id` · **Repositori publik:** `github.com/gunaracorp/165` · Cabang produksi: **`main`**
+![Bahasa](https://img.shields.io/badge/Bahasa-178-D97706)
+![RTL](https://img.shields.io/badge/RTL-11_bahasa-7C3AED)
+![Halaman](https://img.shields.io/badge/sitemap-519_URL-0F8157)
+![SSG](https://img.shields.io/badge/halaman_SSG-488_entri-0F8157)
+![WCAG 2.1 AA](https://img.shields.io/badge/WCAG-2.1_AA-0F8157)
+![PWA](https://img.shields.io/badge/PWA-offline_ready-5B21B6)
+![Roadmap 99](https://img.shields.io/badge/Roadmap_99-99/99_nyata-B45309)
+![Versi](https://img.shields.io/badge/versi-0.4.0-8A6A2A)
+
+**[165.web.id](https://165.web.id)** · [Repositori publik](https://github.com/gunaracorp/165) · Cabang produksi: **`main`** · [Ruang Dokumen](https://165.web.id/#documents)
+
+<img src="assets/readme/divider.svg" alt="pembatas" width="100%"/>
 
 </div>
 
 ---
 
-## 🕌 Apa itu 165 — What is 165
+## Tentang 165 — About 165
 
 **Bahasa Indonesia.**
-165 bukan sekadar situs web. Ia adalah **institusi digital** — platform pengetahuan, arsip, basis riset, direktori, graf pengetahuan, ruang dokumen kanonik, dan sistem sitasi — dibangun agar **setiap pernyataan dapat dilacak ke buktinya**. Ia melestarikan pengetahuan, sanad, dan warisan **TQN Qodiriah Naqsabandiyah** (Thariqah Qadiriyah wa Naqsyabandiyah) secara sumber-utama, jujur, dan tahan zaman.
+165 bukan sekadar situs web. Ia adalah **institusi digital** — platform pengetahuan, arsip, basis riset, direktori, graf pengetahuan, ruang dokumen kanonik, dan sistem sitasi — dibangun agar **setiap pernyataan dapat dilacak ke buktinya**. Ia melestarikan pengetahuan, sanad, dan warisan **Thariqah Qadiriyyah wa Naqsyabandiyah** secara sumber-utama, jujur, dan tahan zaman.
 
 **English.**
 165 is not a website. It is a **digital institution** — a knowledge platform, archive, research base, directory, knowledge graph, canonical document room, and citation system — built so that **every statement can be traced to its evidence**. It preserves the knowledge, sanad, and heritage of **TQN Qodiriah Naqsabandiyah** with source-first honesty, built to outlast trends.
@@ -35,78 +45,134 @@
 
 ---
 
-## ⚖️ Enam Doktrin Institusional — Six Institutional Doctrines
+## Enam Doktrin Institusional — Six Institutional Doctrines
 
 | # | Doktrin (ID) | Doctrine (EN) |
 |---|---|---|
 | 1 | **Source-First** — tidak ada catatan tanpa sumber yang teridentifikasi | **Source-First** — no record without an identified source |
-| 2 | **Bukti bergrade A–F** — setiap catatan membawa tingkat buktinya; F tampil sebagai ketidakpastian, bukan fakta | **Evidence graded A–F** — every record carries its evidence level; F is displayed as uncertainty, never as fact |
-| 3 | **Status verifikasi jujur** — Verified · Documented · Traditional Account · Disputed · Unverified | **Honest verification statuses** — Verified · Documented · Traditional Account · Disputed · Unverified |
-| 4 | **Pure-Append** — sejarah tidak pernah dihapus; koreksi menambah versi, audit, dan snapshot | **Pure-Append** — history is never deleted; corrections add versions, audit entries and snapshots |
-| 5 | **Sanad Safety** — sanad hanya display-only; tidak pernah dikarang, digabung, diprediksi, atau dinilai legitimasinya; simpul yang belum terekam ditandai jujur `[ MATA BLOK ]` | **Sanad Safety** — display-only; never invented, merged, predicted, or ranked; unrecorded generations are marked honestly as `[ MATA BLOK ]` |
-| 6 | **Identitas global** — setiap entitas punya ID kanonik (`165-PERSON-000002`, `165-SANAD-000001`, …) yang stabil lintas tampilan | **Global identity** — every entity carries a stable canonical ID (`165-PERSON-000002`, `165-SANAD-000001`, …) |
+| 2 | **Bukti bergrade A–F** — F tampil sebagai ketidakpastian, bukan fakta | **Evidence graded A–F** — F is displayed as uncertainty, never as fact |
+| 3 | **Status verifikasi jujur** — Verified · Documented · Traditional Account · Disputed · Unverified | **Honest verification statuses** |
+| 4 | **Pure-Append** — sejarah tidak pernah dihapus; koreksi menambah versi, audit, snapshot | **Pure-Append** — history is never deleted; corrections add versions |
+| 5 | **Sanad Safety** — display-only; tidak pernah dikarang, digabung, diprediksi; simpul yang belum terekam ditandai `[ MATA BLOK ]` | **Sanad Safety** — display-only; never invented, merged, predicted |
+| 6 | **Identitas global** — ID kanonik stabil (`165-PERSON-000002`, `165-SANAD-000001`, …) | **Global identity** — stable canonical IDs |
 
-> **Aturan sejarah yang kritis:** "Do not make 165 look more authoritative than its evidence allows — make it more trustworthy than it needs to appear."
+> **Aturan sejarah yang kritis:** *"Do not make 165 look more authoritative than its evidence allows — make it more trustworthy than it needs to appear."*
 
 ---
 
-## 🏛️ Ruang-Ruang Platform — The Platform's Rooms
+## Peta Ruang — The Platform's Rooms
 
-| Ruang (nav) | Isi |
+<div align="center">
+
+**19 ruang tayang + konsol pengelolaan — klik untuk membuka**
+
+</div>
+
+<details open>
+<summary><b>Warisan & Pengetahuan</b> — Heritage & Knowledge</summary>
+
+| Ruang | Isi |
 |---|---|
 | **Beranda / Home** | Identitas institusi, statistik hidup dari data nyata, entitas terpilih, Tanya 165 (AI berpijak sumber), transparansi deposit |
 | **Jelajah / Explore** | Seluruh entitas: tokoh, institusi, tempat, tradisi, istilah, sumber, klaim — dengan bukti & status |
 | **Pustaka / Library** | Katalog kitab, manuskrip & koleksi dengan metadata setara sitasi |
-| **Arsip / Archive** | Dokumen, sejarah lisan & catatan warisan — ter-versioning, ter-audit, dapat diekspor |
+| **Kitab** | Kitab inti dengan bab, terjemahan & catatan ber-grade |
+| **Arsip / Archive** | 3 tab: **Dokumen** · **Manuskrip** (koleksi terdigitalisasi berbasis arsip nyata) · **Museum Digital** (koleksi tayang berdampingan jujur dengan slot deposit) |
 | **Riset / Research** | Sumber, klaim & bibliografi; pemisahan apa yang dikatakan vs apa yang menopangnya |
-| **Akademi / Academy** | Fondasi kurikulum berpijak sumber; sistem terminologi hidup |
-| **Media** | Registri video, audio, dokumenter & fotografi warisan |
-| **Kepercayaan & Metode / Trust** | Arsitektur kepercayaan: sistem bukti A–F, status verifikasi, **Sanad Registry (3 jalur tercatat)**, kebijakan AI anti-fabrikasi |
-| **Manaqib** | **Manaqib Syekh Abdul Qodir Al-Jaelani lengkap** — riwayat hidup, karya, silsilah Qadiriyyah, karamah ber-grade, hikam, posisi dalam TQN, bibliografi |
-| **Rahasia** | **Rahasia Al-Qur'an & Hadis** — lapisan makna zahir-batin, misteri yang memang disembunyikan, ilmu penjaga, peringatan kejujuran, dzikr & sirr dalam TQN |
-| **Tentang / About** | Sejarah & tata kelola institusi |
-| **Dokumen / Documents** | Ruang Dokumen — **8 dokumen kendali kanonik verbatim** (Master Control 000, Tata Kelola 007, Konstitusi Editorial 008, Kebijakan Sumber & Sitasi 009, Kebijakan Koreksi & Sengketa 010, Kebijakan Etika & Transparansi 011, Master Blueprint, Arsitektur Sistem) |
-| **SEO** | Arsitektur 1.200+ halaman permanen, data terstruktur, hreflang 178 bahasa |
-| **Kontribusi / Contribute** | Alur kiriman publik → telaah dewan → publikasi (kontribusi ≠ publikasi) |
-| **Ruang Admin / Admin** | Konsol kurasi internal — registri entitas, wiridian, kontribusi, snapshot, Roadmap 99 (internal) |
-| **CMS 165** | Panel konten gaya WordPress dalam Bahasa Indonesia: Dasbor, Artikel, Halaman, Kitab, Kategori & Tag, Komentar, Media, Peran & Persona, Pengaturan — satu sandi dengan Ruang Admin (`ADMIN_PASSWORD`) |
+| **Manaqib** | **Manaqib Syekh Abdul Qodir Al-Jaelani lengkap** — riwayat hidup, karya, silsilah, karamah ber-grade, hikam |
+| **Rahasia** | **Rahasia Al-Qur'an & Hadis** — lapisan makna zahir-batin, ilmu penjaga, dzikr & sirr dalam TQN |
+| **Kisah & Hikmah** | 35 kisah ber-grade — riwayat tampil seadanya sesuai tingkat buktinya |
 
-### ✦ Empat Jalur Sanad TQN (restorasi ber-sumber)
+</details>
 
-Dari **Master Blueprint §3.4–3.5** yang didepositkan pendiri (baca verbatim di Ruang Dokumen), empat jalur transmisi TQN ke Jawa tercatat (3 dari Blueprint + 1 deposit pendiri) dan tampil display-only dengan grade & sitasi — kini masing-masing punya halaman statis crawlable di **`/sanad`**:
+<details>
+<summary><b>Ibadah & Praktik</b> — Worship & Practice</summary>
 
-1. **Shaykh Abdul Karim Banten** — `165-SANAD-000001`
-2. **Shaykh Ahmad Thalhah Cirebon** — `165-SANAD-000002`
-3. **Shaykh Muhammad Hasbullah Madura** — `165-SANAD-000003`
-4. **Jalur Karawang & Al-Bantani** — `165-SANAD-000004` *(deposit pendiri — sesi 2026)*: Mama Kadzim Asnawi (#38, Menes-Banten) → **Syekh Tuan Guru Aabah Haji Suganda Karawang / Abah Ganda Cikangkung (#39a)** dan **Syekh Abah Haji Sukanta bin Salmin / Sukanta Salmin Labuan al-Banteni (#39b, 1935–2015)**, menamat pada **Majelis Dzikir TQN Cikangkung, Rengasdengklok, Karawang** — ber-sumber daftar bernomor pendiri (S1, Level B) + dossier sumber publik komunitas, disilang-cek "warid ti ahmad kazim bin asnawi banten".
+| Ruang | Isi |
+|---|---|
+| **Wiridian & Bacaan** | Qasidah **Ibadallah Rijalallah** 13 bait (Arab + Latin + arti Indonesia + tafsir — **tanpa arti Sunda**, keputusan Founder 28 Nov 2026), **pemutar "Dengar Arti" beta** (narasi terjemahan 14 MP3 — lantunan Arab tidak pernah disintesis mesin), Nuril Anwar, wiridian TQN, dzikir harian — CMS-managed |
+| **Jadwal Sholat** | Jadwal & waktu sholat |
+| **Tasbih Digital** | Dzikir hitung dengan **total sepanjang waktu + riwayat 90 hari** (rata-rata 7 hari, hari terbaik, grafik 14 hari) |
+| **Akademi 165** | Kurikulum berjenjang 4 tahap (Ikhwan Baru → Murid Bacaan → Santri Sanad → Kurator Muda) + terminologi hidup (206 istilah) |
+| **Bahasa** | 178 bahasa + panel **kurasi dewan lintas bahasa** (draf mesin → telaah dewan → tayang) |
+| **Pasang Aplikasi** | PWA: **Simpan untuk offline** (bacaan & halaman utama masuk cache SW), tombol pasang 1 ketuk, panduan iPhone |
 
-dilanjutkan jaringan pusat **Suryalaya · Rejoso · Mranggen · Pangentongan** — *"the history of TQN is a network, not a single straight line."* Generasi antara yang belum terekam ditandai `[ MATA BLOK ]` — **tidak pernah diprediksi**.
+</details>
+
+<details>
+<summary><b>Kepercayaan & Pengelolaan</b> — Trust & Governance</summary>
+
+| Ruang | Isi |
+|---|---|
+| **Kejujuran / Trust** | Arsitektur kepercayaan: bukti A–F, status verifikasi, **Sanad Registry**, diagram sanad 39 simpul, **Peta Dunia Sanad**, **halaman sanad per-Abah**, kebijakan AI anti-fabrikasi |
+| **Ruang Dokumen** | **8 dokumen kendali kanonik verbatim** (Master Control 000, Tata Kelola 007, Konstitusi Editorial 008, Kebijakan Sumber & Sitasi 009, Kebijakan Koreksi & Sengketa 010, Kebijakan Etika & Transparansi 011, Master Blueprint, Arsitektur Sistem) |
+| **Artikel / Blog** | Artikel terkurasi dari CMS |
+| **Kontribusi** | Alur kiriman publik → telaah dewan → publikasi (kontribusi ≠ publikasi) |
+| **Roadmap 99** | 99 hari pembangunan — **99/99 terealisasi, nol item "Segera"** |
+| **SEO** | Arsitektur 1.200+ halaman permanen: **488 halaman entri SSG** (206 glossary, 78 library, 60 atlas, 78 institution, 22 archive, 44 ask) + 7 indeks, JSON-LD, hreflang 178 bahasa |
+| **Ruang Admin** | Konsol kurasi internal — registri entitas, wiridian, kontribusi, snapshot |
+| **CMS 165** | Panel konten gaya WordPress dalam Bahasa Indonesia: Dasbor, Artikel, Halaman, Kitab, Kategori & Tag, Komentar, Media, Peran & Persona, Pengaturan — satu sandi dengan Ruang Admin (`ADMIN_PASSWORD`), dengan **layar jujur "Database tidak terjangkau"** bila DB mati (bukan pantulan senyap) |
+
+</details>
 
 ---
 
-## 🌍 178 Bahasa — 178 Languages
+## Jalur Sanad TQN — Restorasi ber-sumber
 
-- **Bawaan: Bahasa Indonesia** (SSR `lang="id"`).
-- **6 bahasa kurasi penuh:** Indonesia, Inggris, Melayu, Jawa, Sunda, Arab.
-- **±87 bahasa diterjemahkan AI** (pipeline `i18n:gen`, resume-safe, circuit-breaker 429) — sisanya dapat dipilih dan antarmukanya mengikuti Bahasa Indonesia secara jujur.
-- **11 bahasa RTL** didukung penuh (`dir="rtl"`): ar, fa, ur, he, ps, sd, ug, ku, yi, dv, ckb.
-- Deep-link bahasa: `https://165.web.id/?lang=en` · `?lang=jv` · `?lang=ar` — konsisten dengan hreflang & sitemap.
-- Dokumen warisan & catatan sumber tampil dalam bahasa aslinya (doktrin verbatim).
+<div align="center">
+
+<img src="assets/readme/sanad-flow.svg" alt="Alur jalur sanad TQN — dari puncak sanad hingga majelis pusat" width="100%"/>
+
+</div>
+
+Dari **Master Blueprint §3.4–3.5** yang didepositkan pendiri (baca verbatim di Ruang Dokumen) **plus deposit pendiri sesi 2026**, empat jalur transmisi TQN ke Nusantara tercatat dan tampil display-only dengan grade & sitasi — kini masing-masing punya halaman statis crawlable di **[`/sanad`](https://165.web.id/sanad)**:
+
+| ID | Jalur | Halaman per-Abah |
+|---|---|---|
+| `165-SANAD-000001` | Shaykh Abdul Karim Banten | — |
+| `165-SANAD-000002` | Shaykh Ahmad Thalhah Cirebon | — |
+| `165-SANAD-000003` | Shaykh Muhammad Hasbullah Madura | [Abah Anom Suryalaya](https://165.web.id/sanad/abah-anom-suryalaya) |
+| `165-SANAD-000004` | **Jalur Karawang & Al-Bantani** — deposit pendiri, sesi 2026 (Level B) | [Abah Haji Kaduparasi](https://165.web.id/sanad/abah-kaduparasi) (#39b — Syekh Ahmad Sukanta bin Salmin, Kaduparasi, Labuan, Banten) · [Abah Karawanggana](https://165.web.id/sanad/abah-karawanggana) (#39a — Cikangkung, Rengasdengklok, Karawang) |
+
+Rantai dirender dari mursyid terminal naik ke atas hingga Rasulullah ﷺ apa adanya (S1–S9, ber-grade, JSON-LD, masuk sitemap & shortcut PWA), dilanjutkan jaringan pusat **Suryalaya · Rejoso · Mranggen · Pangentongan** — *"the history of TQN is a network, not a single straight line."*
+
+> Simpul yang belum terekam ditandai jujur `[ MATA BLOK ]` — **tidak pernah diprediksi, tidak pernah dikarang.**
 
 ---
 
-## 🧰 Teknologi — Tech Stack
+## 178 Bahasa — 178 Languages
+
+| Lapisan | Cakupan |
+|---|---|
+| Bawaan | **Bahasa Indonesia** (SSR `lang="id"`) |
+| Kurasi penuh | Indonesia, Inggris, Melayu, Jawa, Sunda, Arab |
+| Terjemahan AI | ±87 bahasa (pipeline `i18n:gen`, resume-safe, circuit-breaker 429) — sisanya mengikuti Bahasa Indonesia secara jujur |
+| RTL penuh | 11 bahasa (`dir="rtl"`): ar, fa, ur, he, ps, sd, ug, ku, yi, dv, ckb |
+| Deep-link | `https://165.web.id/?lang=en` · `?lang=jv` · `?lang=ar` — konsisten dengan hreflang & sitemap |
+
+---
+
+## Arsitektur & Teknologi — Architecture & Tech Stack
+
+<div align="center">
+
+<img src="assets/readme/architecture.svg" alt="Arsitektur aliran data 165" width="100%"/>
+
+</div>
 
 | Lapis | Teknologi |
 |---|---|
-| Framework | **Next.js 16** (App Router, single-route SPA institusional) + **TypeScript 5** |
-| UI | **Tailwind CSS 4** + shadcn/ui (New York) + Lucide; identitas v.4 "Emerald Radiance" (zamrud `oklch` + kuningan), font Nunito + serif display |
-| Data | **Prisma ORM + SQLite** (`db/custom.db` ikut di-commit); snapshot statis `src/data/heritage-snapshot.json` sebagai jaring pengaman tanpa-DB, plus resolver runtime `src/lib/db.ts` yang menyalin DB ke `/tmp` di lingkungan serverless agar CMS/admin hidup |
+| Framework | **Next.js 16** (App Router, standalone build, Turbopack) + **TypeScript 5** strict + React 19 |
+| UI | **Tailwind CSS 4** + shadcn/ui (New York) + Lucide; identitas "Emerald Radiance" (zamrud `oklch` + kuningan), font Nunito + serif display |
+| Data | **Prisma ORM + SQLite** (`db/custom.db` ikut di-commit); snapshot statis `src/data/heritage-snapshot.json` sebagai jaring pengaman tanpa-DB; resolver runtime `src/lib/db.ts` menyalin DB ke `/tmp` di serverless agar CMS/admin hidup |
 | Server state | TanStack Query; state graf & entitas via API routes |
 | i18n | Mesin i18n mandiri (`useSyncExternalStore`), kamus kurasi + kamus AI per-bahasa ter-code-split |
+| PWA | Service worker v4, offline bacaan & audio, shortcut halaman sanad |
 | AI | `z-ai-web-dev-sdk` (backend-only) — Tanya 165 & pipeline terjemahan, dengan larangan keras anti-fabrikasi (sanad, ijazah, kutipan) |
 
-### Prasyarat & Menjalankan — Prerequisites & Running
+---
+
+## Menjalankan — Running
 
 ```bash
 # Bun (disarankan) — https://bun.sh
@@ -115,8 +181,9 @@ bun install
 # basis data
 bun run db:push          # push schema Prisma → SQLite
 bun run sanad:seed       # restorasi 3 jalur sanad Blueprint (additive, idempoten)
-bun run karawang:seed   # rekam Jalur Karawang & Al-Bantani — deposit pendiri (additive, idempoten)
-bun run wiridian:seed   # Wiridian & Bacaan (qasidah Ibadallah, Nuril Anwar, wiridian, dzikir harian) — qasidah tanpa arti Sunda; sisanya Arab+Sunda+Indonesia+tafsir
+bun run karawang:seed    # rekam Jalur Karawang & Al-Bantani — deposit pendiri (additive, idempoten)
+bun run wiridian:seed    # Wiridian & Bacaan — qasidah tanpa arti Sunda; sisanya Arab+Sunda+Indonesia+tafsir
+bun run kitab:seed       # Seed Kitab
 bun run dev              # http://localhost:3000
 
 # produksi (standalone VPS / Node)
@@ -135,7 +202,7 @@ bun run build && bun start
 | `bun run lint` | ESLint (disiplin kode & aturan Next) |
 | `bun run db:push` | Sinkronisasi schema Prisma |
 | `bun run sanad:seed` | Seed restorasi sanad (additive, idempoten — pure append) |
-| `bun run karawang:seed` | Rekam Jalur Karawang & Al-Bantani — deposit pendiri (additive, idempoten) |
+| `bun run karawang:seed` | Rekam Jalur Karawang & Al-Bantani (additive, idempoten) |
 | `bun run wiridian:seed` | Seed Wiridian & Bacaan (additive, idempoten) |
 | `bun run kitab:seed` | Seed Kitab (additive, idempoten) |
 | `bun run seed:all` | Seluruh seed inti sekaligus |
@@ -147,7 +214,7 @@ bun run build && bun start
 
 ---
 
-## 📜 Tata Kelola & Dokumen Kanonik — Governance & Canonical Documents
+## Tata Kelola & Dokumen Kanonik — Governance
 
 Delapan dokumen kendali didepositkan pendiri dan **dibaca verbatim** di Ruang Dokumen — tanpa parafrasa, dengan ID kanonik, versi, dan status masing-masing. Sumber kebenaran fisiknya: `docs/canon/*.md`; salinan situs diregenerasi lewat `bun run docs:gen`. Perubahan hanya lewat alur tata kelola — **tidak pernah disunting diam-diam**.
 
@@ -155,18 +222,12 @@ Rekam kelembagaan berjalan di `worklog.md` (pure-append, satu arsip bersama untu
 
 ---
 
-## ✅ Kualitas & Verifikasi — Quality & Verification
-
-- `bun run lint` bersih; TypeScript strict.
-- Verifikasi end-to-end dengan **Agent Browser**: setiap ruang diklik, dibuka di desktop 1440 & mobile 390, konsol & page-error dipantau, dev.log diperiksa; tangkapan layar diarsipkan di `.qa/`.
-- Statistik beranda dihitung dari data nyata (bukan angka karangan); UI **tidak pernah mengklaim lebih dari datanya**.
-
-## 🚀 Deployment & Operasional Produksi
+## Deployment & Operasional Produksi
 
 ### Vercel (produksi aktif — 165.web.id)
 
 - Sumber: repositori `gunaracorp/165`, **Production Branch wajib `main`** (Vercel → Project Settings → Git).
-- Bila deployment tampil kadaluarsa/`DEPLOYMENT_NOT_FOUND`: sambungkan ulang *Git Provider* (GitHub App) → pastikan repo terpilih → pastikan Production Branch `main` → **Redeploy** (tanpa build cache). Setiap push ke `main` akan otomatis ter-deploy.
+- Bila deployment tampil kadaluarsa atau `DEPLOYMENT_NOT_FOUND`: sambungkan ulang *Git Provider* (GitHub App) → pastikan repo terpilih → pastikan **Production Branch `main`** → **Redeploy** (tanpa build cache). Setelah itu setiap push ke `main` otomatis ter-deploy.
 - **SQLite di serverless, jujur:** `db/custom.db` yang di-commit dikirim ke dalam bundle server (`outputFileTracingIncludes`) dan resolver runtime (`src/lib/db.ts`) menyalinnya ke `/tmp` saat cold-start. Akibatnya: **baca data penuh** (CMS/admin hidup, wiridian `source:db`), sedangkan **tulis bersifat per-instance** dan hilang saat instance didaur ulang. Jangka panjang bila tulisan CMS harus permanen: pindah ke DB remote (Turso/Postgres) lewat `DATABASE_URL`.
 - UI admin/CMS menampilkan keadaan jujur — bila basis data tidak terjangkau, muncul layar "Database tidak terjangkau" dengan tombol coba-lagi, **bukan** pantulan senyap ke form login.
 - **Keamanan:** set `ADMIN_PASSWORD` di environment produksi; jangan pernah menyimpan token/kredensial di dalam repo.
@@ -179,21 +240,30 @@ bun run build && bun start   # server.js standalone di .next/standalone
 
 Publikasi domain `165.web.id` serta pengumuman resmi tetap keputusan pendiri.
 
-## 📈 Status Terbuka (jujur)
+---
 
-- **Tercatat:** 8 dokumen kanonik, 4 jalur sanad (3 Blueprint + 1 deposit pendiri Karawang & Al-Bantani), entitas & relasi ber-grade, Manaqib lengkap, Rahasia Kitab Suci, Kisah & Hikmah (35 kisah ber-grade), **Wiridian & Bacaan (qasidah Ibadallah Rijalallah 13 bait — tanpa arti Sunda per permintaan Founder —, Nuril Anwar, wiridian TQN, dzikir harian — Arab + Latin + arti Sunda & Indonesia + tafsir makna, CMS-managed)**, 178 bahasa.
-- **Halaman sanad per-jalur (2 Des 2026, permintaan Founder):** `/sanad` + 3 halaman statis crawlable — **Abah Haji Kaduparasi** (Jalur Al-Bantani — Syekh Ahmad Sukanta bin Salmin, Kaduparasi, Labuan, Banten), **Abah Karawanggana** (Jalur Karawang — Cikangkung, Rengasdengklok, Karawang), dan Abah Anom Suryalaya; rantai dirender dari mursyid terminal naik ke atas hingga Rasulullah ﷺ apa adanya (S1–S9, ber-grade, JSON-LD, masuk sitemap & shortcut PWA).
+## Status Terbuka (jujur) — Open Status
+
+- **Tercatat:** 8 dokumen kanonik · **4 jalur sanad** (3 Blueprint + 1 deposit pendiri Karawang & Al-Bantani) · 91 entitas / 69 relasi / 14 sanadLinks · Manaqib lengkap · Rahasia Kitab Suci · 35 kisah ber-grade.
+- **Wiridian & Bacaan (CMS-managed):** qasidah Ibadallah Rijalallah 13 bait — Arab + Latin + arti Indonesia + tafsir (**arti Sunda dihapus per permintaan Founder, 28 Nov 2026**), Nuril Anwar, wiridian TQN, dzikir harian; **audio narasi arti beta** (14 MP3, lantunan Arab tidak pernah dibuat mesin — lafaz ibadah mengikuti majelis/ijazah).
+- **PWA offline (SW v4):** "Simpan untuk offline" di ruang Bacaan (cache API + halaman + audio), kartu pasang aplikasi 1 ketuk (Chromium/Android) + panduan iPhone, tasbih dengan riwayat 90 hari.
+- **Warisan nyata (beta):** Arsip Manuskrip (5 entri ber-badge tingkat bukti), Museum Digital (6 koleksi tayang + slot deposit jujur), Akademi 4 jenjang, Sertifikasi Kurator (arsip 165 — bukan ijazah thariqat), Peta Dunia Sanad (simpul barat → timur dari lapangan `place`).
+- **Halaman sanad per-jalur (Des 2026):** `/sanad` + 3 halaman statis crawlable — Abah Haji Kaduparasi, Abah Karawanggana, Abah Anom Suryalaya.
+- **SEO:** 488 halaman entri SSG + 7 indeks; **sitemap 519 URL**; slug unik 100%; JSON-LD per kind; zero client JS di halaman entri.
+- **Roadmap 99: 99/99 hari terealisasi — nol item "Segera".**
 - **Ditunggu deposit:** Founder's Charter & dokumen yang masih dideklarasikan, dossier ijazah per-generasi (Qadiriyya & Naqshbandiyya), arsip kitab & manuskrip internal, dokumentasi praktik majelis lokal.
 
 ---
 
 <div align="center">
 
+<img src="assets/readme/wave.svg" alt="Every statement carries its evidence" width="100%"/>
+
 **© 165 — didirikan oleh Master Polymath, Sage Universal — The Ultimate Problem Solver,
 bersama gabungan 46 Dewan Pakar lintas bidang yang masing-masing berpengalaman lebih dari 150 tahun.**
 
 *Kredit dedikasi & kurasi kolektif — diterbitkan sebagai penghormatan bagi para penjaga ilmu.*
 
-**Every statement carries its evidence. · Setiap pernyataan membawa buktinya.** 🕌
+**Every statement carries its evidence. · Setiap pernyataan membawa buktinya.**
 
 </div>

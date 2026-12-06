@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480" role="img" aria-label="165.web.id - Platform Global Warisan Digital TQN">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06100d"/>
+      <stop offset="0.55" stop-color="#0a1c15"/>
+      <stop offset="1" stop-color="#06100d"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8a6a2a"/>
+      <stop offset="0.5" stop-color="#f0cf8a"/>
+      <stop offset="1" stop-color="#8a6a2a"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3ddc9a" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#3ddc9a" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#3ddc9a" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glowE" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#10b981" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowG" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e6b866" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#e6b866" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="lattice" width="76" height="76" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke="#2fbd8b" stroke-opacity="0.08" transform="translate(38,38)">
+        <rect x="-15" y="-15" width="30" height="30"/>
+        <rect x="-15" y="-15" width="30" height="30" transform="rotate(45)"/>
+      </g>
+      <circle cx="38" cy="38" r="2.6" fill="#2fbd8b" fill-opacity="0.06"/>
+    </pattern>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7e7c3"/>
+      <stop offset="0.5" stop-color="#e6b866"/>
+      <stop offset="1" stop-color="#9a7430"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="480" fill="url(#bg)"/>
+  <rect width="1200" height="480" fill="url(#lattice)"/>
+
+  <ellipse cx="180" cy="90" rx="330" ry="240" fill="url(#glowE)">
+    <animate attributeName="cx" values="180;260;180" dur="14s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse cx="1030" cy="400" rx="360" ry="250" fill="url(#glowG)">
+    <animate attributeName="cx" values="1030;960;1030" dur="16s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <rect x="-520" y="0" width="520" height="480" fill="url(#sweep)">
+    <animateTransform attributeName="transform" type="translate" values="-320,0;1520,0" dur="10s" repeatCount="indefinite"/>
+  </rect>
+
+  <g fill="#3ddc9a">
+    <circle cx="120" cy="360" r="2.4">
+      <animate attributeName="cy" values="360;300;360" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.1;0.8;0.1" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="210" cy="140" r="1.8">
+      <animate attributeName="cy" values="140;200;140" dur="11s" begin="1s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.7;0.1;0.7" dur="11s" begin="1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="320" cy="420" r="2.8">
+      <animate attributeName="cy" values="420;350;420" dur="8s" begin="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15;0.9;0.15" dur="8s" begin="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="905" cy="120" r="2.2">
+      <animate attributeName="cy" values="120;185;120" dur="10s" begin="0.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;0.1;0.8" dur="10s" begin="0.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1000" cy="330" r="1.7">
+      <animate attributeName="cy" values="330;270;330" dur="12s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.9;0.2" dur="12s" begin="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1090" cy="210" r="2.5">
+      <animate attributeName="cy" values="210;150;210" dur="9.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.1;0.85;0.1" dur="9.5s" begin="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="60" cy="220" r="1.6">
+      <animate attributeName="cy" values="220;280;220" dur="13s" begin="2.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0.15;0.6" dur="13s" begin="2.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <g transform="translate(600,196)" opacity="0.22">
+    <circle r="150" fill="none" stroke="#e6b866" stroke-width="1" stroke-dasharray="4 10">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="40s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="132" fill="none" stroke="#2fbd8b" stroke-width="1" stroke-dasharray="2 8">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="30s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <g stroke="#e6b866" stroke-opacity="0.55" fill="none" stroke-width="1.4">
+    <path d="M28 84 L28 28 L84 28"/>
+    <path d="M1116 28 L1172 28 L1172 84"/>
+    <path d="M1172 396 L1172 452 L1116 452"/>
+    <path d="M84 452 L28 452 L28 396"/>
+  </g>
+
+  <text x="600" y="178" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="128" font-weight="bold" fill="url(#titleGrad)" letter-spacing="6">165</text>
+
+  <rect x="480" y="208" width="240" height="3" rx="1.5" fill="url(#gold)">
+    <animate attributeName="width" values="120;240;120" dur="7s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="540;480;540" dur="7s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="600" y="250" text-anchor="middle" font-family="'Courier New', monospace" font-size="25" letter-spacing="10" fill="#e6b866">165.WEB.ID</text>
+
+  <g font-family="Verdana, Geneva, sans-serif">
+    <text x="600" y="290" text-anchor="middle" font-size="16" letter-spacing="5" fill="#cfe9de">PLATFORM GLOBAL WARISAN DIGITAL</text>
+    <text x="600" y="318" text-anchor="middle" font-size="14" font-style="italic" font-family="Georgia, 'Times New Roman', serif" fill="#8fd7b6">Thariqah Qadiriyyah wa Naqsyabandiyah</text>
+  </g>
+
+  <g stroke="#1d5c44" stroke-width="1">
+    <line x1="300" y1="344" x2="410" y2="344"/>
+    <line x1="790" y1="344" x2="900" y2="344"/>
+  </g>
+  <rect x="461" y="338" width="12" height="12" fill="none" stroke="#e6b866" stroke-width="1.2" transform="rotate(45 467 344)"/>
+  <rect x="727" y="338" width="12" height="12" fill="none" stroke="#e6b866" stroke-width="1.2" transform="rotate(45 733 344)"/>
+
+  <g font-family="Verdana, Geneva, sans-serif" font-size="14" text-anchor="middle">
+    <text x="600" y="380" fill="#9fb8ac">Setiap pernyataan membawa buktinya — every statement carries its evidence.
+      <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.28;0.31;0.98;1" dur="12s" repeatCount="indefinite"/>
+    </text>
+    <text x="600" y="380" fill="#9fb8ac" opacity="0">Satu sumber, banyak pengalaman — one source, many experiences.
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.30;0.33;0.61;0.64" dur="12s" repeatCount="indefinite"/>
+    </text>
+    <text x="600" y="380" fill="#9fb8ac" opacity="0">Sejarah tidak pernah dihapus; koreksi menambah — history is never deleted.
+      <animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.63;0.66;0.97" dur="12s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <circle cx="560" cy="412" r="3" fill="#3ddc9a">
+    <animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="600" cy="412" r="3" fill="#e6b866">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="640" cy="412" r="3" fill="#3ddc9a">
+    <animate attributeName="opacity" values="1;0.2;1" dur="2.4s" begin="1.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <text x="600" y="442" text-anchor="middle" font-family="'Courier New', monospace" font-size="12" letter-spacing="4" fill="#5f7f72">SOURCE-FIRST · PURE-APPEND · SANAD SAFETY</text>
+</svg>

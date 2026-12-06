@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460" role="img" aria-label="Arsitektur aliran data 165: peramban, Next.js, API, Prisma, SQLite, serverless bootstrap">
+  <defs>
+    <linearGradient id="abg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06100d"/>
+      <stop offset="1" stop-color="#081511"/>
+    </linearGradient>
+    <linearGradient id="agold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8a6a2a"/>
+      <stop offset="0.5" stop-color="#f0cf8a"/>
+      <stop offset="1" stop-color="#8a6a2a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="460" fill="url(#abg)"/>
+
+  <g stroke="#10b981" stroke-opacity="0.8" stroke-width="1.6" fill="none" stroke-dasharray="6 6">
+    <line x1="210" y1="75" x2="232" y2="75">
+      <animate attributeName="stroke-dashoffset" values="12;0" dur="1.2s" repeatCount="indefinite"/>
+    </line>
+    <line x1="420" y1="75" x2="442" y2="75">
+      <animate attributeName="stroke-dashoffset" values="12;0" dur="1.2s" begin="0.3s" repeatCount="indefinite"/>
+    </line>
+    <line x1="630" y1="75" x2="652" y2="75">
+      <animate attributeName="stroke-dashoffset" values="12;0" dur="1.2s" begin="0.6s" repeatCount="indefinite"/>
+    </line>
+    <line x1="840" y1="75" x2="862" y2="75">
+      <animate attributeName="stroke-dashoffset" values="12;0" dur="1.2s" begin="0.9s" repeatCount="indefinite"/>
+    </line>
+    <line x1="330" y1="112" x2="330" y2="166">
+      <animate attributeName="stroke-dashoffset" values="12;0" dur="1.2s" repeatCount="indefinite"/>
+    </line>
+    <path d="M930 210 H960 V114">
+      <animate attributeName="stroke-dashoffset" values="12;0" dur="1.6s" repeatCount="indefinite"/>
+    </path>
+    <line x1="990" y1="285" x2="990" y2="114">
+      <animate attributeName="stroke-dashoffset" values="12;0" dur="1.6s" repeatCount="indefinite"/>
+    </line>
+  </g>
+  <g fill="#3ddc9a">
+    <polygon points="240,75 233,71 233,79"/>
+    <polygon points="450,75 443,71 443,79"/>
+    <polygon points="660,75 653,71 653,79"/>
+    <polygon points="870,75 863,71 863,79"/>
+    <polygon points="330,172 326,165 334,165"/>
+    <polygon points="960,108 956,115 964,115"/>
+    <polygon points="990,108 986,115 994,115"/>
+  </g>
+
+  <g>
+    <rect x="30" y="40" width="180" height="70" rx="10" fill="#0c231b" stroke="#1d5c44" stroke-width="1.4"/>
+    <text x="120" y="70" text-anchor="middle" font-family="'Courier New', monospace" font-size="13" letter-spacing="2" fill="#e6b866">PERAMBAN</text>
+    <text x="120" y="90" text-anchor="middle" font-family="Verdana, sans-serif" font-size="10.5" fill="#9fc4b4">SPA institusional · PWA offline</text>
+
+    <rect x="240" y="40" width="180" height="70" rx="10" fill="#0f2d22" stroke="#2fbd8b" stroke-width="1.6"/>
+    <text x="330" y="70" text-anchor="middle" font-family="'Courier New', monospace" font-size="13" letter-spacing="2" fill="#eaf6ef">NEXT.JS 16</text>
+    <text x="330" y="90" text-anchor="middle" font-family="Verdana, sans-serif" font-size="10.5" fill="#9fc4b4">App Router · standalone build</text>
+
+    <rect x="450" y="40" width="180" height="70" rx="10" fill="#0c231b" stroke="#1d5c44" stroke-width="1.4"/>
+    <text x="540" y="70" text-anchor="middle" font-family="'Courier New', monospace" font-size="13" letter-spacing="2" fill="#e6b866">API ROUTES</text>
+    <text x="540" y="90" text-anchor="middle" font-family="Verdana, sans-serif" font-size="10.5" fill="#9fc4b4">/api/* · TanStack Query</text>
+
+    <rect x="660" y="40" width="180" height="70" rx="10" fill="#0c231b" stroke="#1d5c44" stroke-width="1.4"/>
+    <text x="750" y="70" text-anchor="middle" font-family="'Courier New', monospace" font-size="13" letter-spacing="2" fill="#e6b866">PRISMA ORM</text>
+    <text x="750" y="90" text-anchor="middle" font-family="Verdana, sans-serif" font-size="10.5" fill="#9fc4b4">schema.prisma · typed</text>
+
+    <rect x="870" y="40" width="240" height="70" rx="10" fill="#112b21" stroke="url(#agold)" stroke-width="1.6"/>
+    <text x="990" y="70" text-anchor="middle" font-family="'Courier New', monospace" font-size="13" letter-spacing="2" fill="#f0cf8a">SQLITE</text>
+    <text x="990" y="90" text-anchor="middle" font-family="Verdana, sans-serif" font-size="10.5" fill="#9fc4b4">db/custom.db (ikut di-commit)</text>
+  </g>
+
+  <rect x="240" y="172" width="230" height="56" rx="10" fill="#0c231b" stroke="#1d5c44" stroke-width="1.2"/>
+  <text x="355" y="192" text-anchor="middle" font-family="'Courier New', monospace" font-size="11.5" fill="#e6b866">HALAMAN RSC (SSG)</text>
+  <text x="355" y="208" text-anchor="middle" font-family="Verdana, sans-serif" font-size="10" fill="#9fc4b4">488 entri + 7 indeks · sitemap 519</text>
+  <text x="355" y="221" text-anchor="middle" font-family="Verdana, sans-serif" font-size="10" fill="#9fc4b4">JSON-LD · canonical · OG</text>
+
+  <rect x="490" y="172" width="440" height="80" rx="10" fill="#171309" stroke="#a8853a" stroke-width="1.2" stroke-dasharray="6 5"/>
+  <text x="710" y="196" text-anchor="middle" font-family="'Courier New', monospace" font-size="12" letter-spacing="2" fill="#f0cf8a">SERVERLESS — VERCEL LAMBDA</text>
+  <text x="710" y="218" text-anchor="middle" font-family="Verdana, sans-serif" font-size="10.5" fill="#d3c39a">cold-start: resolver src/lib/db.ts menyalin DB ke /tmp/165-tqn.db</text>
+  <text x="710" y="236" text-anchor="middle" font-family="Verdana, sans-serif" font-size="10.5" fill="#d3c39a">baca penuh · tulis per-instance (hilang saat recycle) — jujur di UI</text>
+
+  <text x="195" y="277" font-family="'Courier New', monospace" font-size="10.5" letter-spacing="2" fill="#5f7f72">SUMBER DATA · KONTEN · DOKUMEN</text>
+  <line x1="190" y1="285" x2="1055" y2="285" stroke="#1d5c44" stroke-width="1.4" stroke-dasharray="6 6">
+    <animate attributeName="stroke-dashoffset" values="24;0" dur="2s" repeatCount="indefinite"/>
+  </line>
+
+  <g>
+    <rect x="30" y="315" width="320" height="70" rx="10" fill="#0c231b" stroke="#1d5c44" stroke-width="1.4"/>
+    <text x="190" y="345" text-anchor="middle" font-family="'Courier New', monospace" font-size="12.5" letter-spacing="1.5" fill="#e6b866">CMS 165 — PANEL KURASI</text>
+    <text x="190" y="365" text-anchor="middle" font-family="Verdana, sans-serif" font-size="10.5" fill="#9fc4b4">gaya WordPress · satu sandi ADMIN_PASSWORD</text>
+
+    <rect x="390" y="315" width="250" height="70" rx="10" fill="#0c231b" stroke="#1d5c44" stroke-width="1.4"/>
+    <text x="515" y="345" text-anchor="middle" font-family="'Courier New', monospace" font-size="12.5" letter-spacing="1.5" fill="#e6b866">SEED IDEMPOTEN</text>
+    <text x="515" y="365" text-anchor="middle" font-family="Verdana, sans-serif" font-size="10.5" fill="#9fc4b4">sanad · karawang · wiridian · kitab</text>
+
+    <rect x="680" y="315" width="220" height="70" rx="10" fill="#0c231b" stroke="#1d5c44" stroke-width="1.4"/>
+    <text x="790" y="345" text-anchor="middle" font-family="'Courier New', monospace" font-size="12.5" letter-spacing="1.5" fill="#e6b866">SNAPSHOT JSON</text>
+    <text x="790" y="365" text-anchor="middle" font-family="Verdana, sans-serif" font-size="10.5" fill="#9fc4b4">heritage-snapshot.json — pengaman</text>
+
+    <rect x="940" y="315" width="230" height="70" rx="10" fill="#0c231b" stroke="#1d5c44" stroke-width="1.4"/>
+    <text x="1055" y="345" text-anchor="middle" font-family="'Courier New', monospace" font-size="12.5" letter-spacing="1.5" fill="#e6b866">DOKUMEN KANONIK</text>
+    <text x="1055" y="365" text-anchor="middle" font-family="Verdana, sans-serif" font-size="10.5" fill="#9fc4b4">docs/canon → docs:gen (verbatim)</text>
+  </g>
+  <g stroke="#1d5c44" stroke-width="1.2">
+    <line x1="190" y1="315" x2="190" y2="285"/>
+    <line x1="515" y1="315" x2="515" y2="285"/>
+    <line x1="790" y1="315" x2="790" y2="285"/>
+    <line x1="1055" y1="315" x2="1055" y2="285"/>
+  </g>
+
+  <text x="600" y="428" text-anchor="middle" font-family="Verdana, sans-serif" font-size="11.5" fill="#5f7f72">UI tidak pernah mengklaim lebih dari datanya — statistik beranda dihitung dari data nyata, bukan angka karangan</text>
+</svg>
