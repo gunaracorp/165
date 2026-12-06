@@ -16,7 +16,7 @@
 ![178 Bahasa](https://img.shields.io/badge/Bahasa-178-D97706)
 ![WCAG 2.1 AA](https://img.shields.io/badge/WCAG-2.1_AA-0F8157)
 
-**Domain kanonik:** `https://165.web.id` — repositori publik akan diumumkan oleh pendiri.
+**Domain kanonik:** `https://165.web.id` · **Repositori publik:** `github.com/gunaracorp/165` · Cabang produksi: **`main`**
 
 </div>
 
@@ -68,11 +68,12 @@
 | **Dokumen / Documents** | Ruang Dokumen — **8 dokumen kendali kanonik verbatim** (Master Control 000, Tata Kelola 007, Konstitusi Editorial 008, Kebijakan Sumber & Sitasi 009, Kebijakan Koreksi & Sengketa 010, Kebijakan Etika & Transparansi 011, Master Blueprint, Arsitektur Sistem) |
 | **SEO** | Arsitektur 1.200+ halaman permanen, data terstruktur, hreflang 178 bahasa |
 | **Kontribusi / Contribute** | Alur kiriman publik → telaah dewan → publikasi (kontribusi ≠ publikasi) |
-| **Ruang Admin / Admin** | Konsol kurasi internal |
+| **Ruang Admin / Admin** | Konsol kurasi internal — registri entitas, wiridian, kontribusi, snapshot, Roadmap 99 (internal) |
+| **CMS 165** | Panel konten gaya WordPress dalam Bahasa Indonesia: Dasbor, Artikel, Halaman, Kitab, Kategori & Tag, Komentar, Media, Peran & Persona, Pengaturan — satu sandi dengan Ruang Admin (`ADMIN_PASSWORD`) |
 
 ### ✦ Empat Jalur Sanad TQN (restorasi ber-sumber)
 
-Dari **Master Blueprint §3.4–3.5** yang didepositkan pendiri (baca verbatim di Ruang Dokumen), tiga jalur transmisi TQN ke Jawa tercatat dan tampil display-only dengan grade & sitasi:
+Dari **Master Blueprint §3.4–3.5** yang didepositkan pendiri (baca verbatim di Ruang Dokumen), empat jalur transmisi TQN ke Jawa tercatat (3 dari Blueprint + 1 deposit pendiri) dan tampil display-only dengan grade & sitasi — kini masing-masing punya halaman statis crawlable di **`/sanad`**:
 
 1. **Shaykh Abdul Karim Banten** — `165-SANAD-000001`
 2. **Shaykh Ahmad Thalhah Cirebon** — `165-SANAD-000002`
@@ -100,7 +101,7 @@ dilanjutkan jaringan pusat **Suryalaya · Rejoso · Mranggen · Pangentongan** �
 |---|---|
 | Framework | **Next.js 16** (App Router, single-route SPA institusional) + **TypeScript 5** |
 | UI | **Tailwind CSS 4** + shadcn/ui (New York) + Lucide; identitas v.4 "Emerald Radiance" (zamrud `oklch` + kuningan), font Nunito + serif display |
-| Data | **Prisma ORM + SQLite**; ekspor snapshot statis (`src/data/heritage-snapshot.json`) sebagai jaring pengaman tanpa-DB (Vercel-safe) |
+| Data | **Prisma ORM + SQLite** (`db/custom.db` ikut di-commit); snapshot statis `src/data/heritage-snapshot.json` sebagai jaring pengaman tanpa-DB, plus resolver runtime `src/lib/db.ts` yang menyalin DB ke `/tmp` di lingkungan serverless agar CMS/admin hidup |
 | Server state | TanStack Query; state graf & entitas via API routes |
 | i18n | Mesin i18n mandiri (`useSyncExternalStore`), kamus kurasi + kamus AI per-bahasa ter-code-split |
 | AI | `z-ai-web-dev-sdk` (backend-only) — Tanya 165 & pipeline terjemahan, dengan larangan keras anti-fabrikasi (sanad, ijazah, kutipan) |
@@ -117,6 +118,13 @@ bun run sanad:seed       # restorasi 3 jalur sanad Blueprint (additive, idempote
 bun run karawang:seed   # rekam Jalur Karawang & Al-Bantani — deposit pendiri (additive, idempoten)
 bun run wiridian:seed   # Wiridian & Bacaan (qasidah Ibadallah, Nuril Anwar, wiridian, dzikir harian) — qasidah tanpa arti Sunda; sisanya Arab+Sunda+Indonesia+tafsir
 bun run dev              # http://localhost:3000
+
+# produksi (standalone VPS / Node)
+bun run build && bun start
+
+# environment produksi (Vercel/VPS)
+# DATABASE_URL  — biarkan kosong di serverless: resolver otomatis memakai db/custom.db yang di-commit
+# ADMIN_PASSWORD — WAJIB diganti di produksi (default pengembangan tercantum di tab Panduan Ruang Admin)
 ```
 
 ### Skrip — Scripts
@@ -127,6 +135,12 @@ bun run dev              # http://localhost:3000
 | `bun run lint` | ESLint (disiplin kode & aturan Next) |
 | `bun run db:push` | Sinkronisasi schema Prisma |
 | `bun run sanad:seed` | Seed restorasi sanad (additive, idempoten — pure append) |
+| `bun run karawang:seed` | Rekam Jalur Karawang & Al-Bantani — deposit pendiri (additive, idempoten) |
+| `bun run wiridian:seed` | Seed Wiridian & Bacaan (additive, idempoten) |
+| `bun run kitab:seed` | Seed Kitab (additive, idempoten) |
+| `bun run seed:all` | Seluruh seed inti sekaligus |
+| `bun run build` | Build produksi standalone + salin static/public/db ke bundle |
+| `bun run start` | Jalankan hasil build standalone |
 | `bun run db:export` | Ekspor snapshot `heritage-snapshot.json` (jaring pengaman tanpa-DB) |
 | `bun run docs:gen` | Regenerasi salinan dokumen kanonik dari `docs/canon/` |
 | `bun run i18n:gen` | Pipeline terjemahan antarmuka (±87 bahasa, resume-safe) |
@@ -147,9 +161,23 @@ Rekam kelembagaan berjalan di `worklog.md` (pure-append, satu arsip bersama untu
 - Verifikasi end-to-end dengan **Agent Browser**: setiap ruang diklik, dibuka di desktop 1440 & mobile 390, konsol & page-error dipantau, dev.log diperiksa; tangkapan layar diarsipkan di `.qa/`.
 - Statistik beranda dihitung dari data nyata (bukan angka karangan); UI **tidak pernah mengklaim lebih dari datanya**.
 
-## 🚀 Deployment
+## 🚀 Deployment & Operasional Produksi
 
-Siap Vercel (standalone). Snapshot `heritage-snapshot.json` membuat UI tetap utuh walau database tidak tersedia. Langkah publikasi domain `165.web.id` serta pengumuman repositori publik adalah keputusan pendiri.
+### Vercel (produksi aktif — 165.web.id)
+
+- Sumber: repositori `gunaracorp/165`, **Production Branch wajib `main`** (Vercel → Project Settings → Git).
+- Bila deployment tampil kadaluarsa/`DEPLOYMENT_NOT_FOUND`: sambungkan ulang *Git Provider* (GitHub App) → pastikan repo terpilih → pastikan Production Branch `main` → **Redeploy** (tanpa build cache). Setiap push ke `main` akan otomatis ter-deploy.
+- **SQLite di serverless, jujur:** `db/custom.db` yang di-commit dikirim ke dalam bundle server (`outputFileTracingIncludes`) dan resolver runtime (`src/lib/db.ts`) menyalinnya ke `/tmp` saat cold-start. Akibatnya: **baca data penuh** (CMS/admin hidup, wiridian `source:db`), sedangkan **tulis bersifat per-instance** dan hilang saat instance didaur ulang. Jangka panjang bila tulisan CMS harus permanen: pindah ke DB remote (Turso/Postgres) lewat `DATABASE_URL`.
+- UI admin/CMS menampilkan keadaan jujur — bila basis data tidak terjangkau, muncul layar "Database tidak terjangkau" dengan tombol coba-lagi, **bukan** pantulan senyap ke form login.
+- **Keamanan:** set `ADMIN_PASSWORD` di environment produksi; jangan pernah menyimpan token/kredensial di dalam repo.
+
+### VPS / Node standalone
+
+```bash
+bun run build && bun start   # server.js standalone di .next/standalone
+```
+
+Publikasi domain `165.web.id` serta pengumuman resmi tetap keputusan pendiri.
 
 ## 📈 Status Terbuka (jujur)
 
