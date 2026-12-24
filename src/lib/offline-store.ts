@@ -4,9 +4,9 @@
 // 165 — SIMPAN OFFLINE (Wiridian Offline Penuh · hari ke-90)
 // Menyimpan seluruh bacaan & halaman utama ke cache service worker
 // sehingga majelis tetap hidup tanpa sinyal. Konsisten dengan
-// strategi cache di public/sw.js (API_CACHE = '165-v2-api').
+// strategi cache di public/sw.js (API_CACHE = '165-v5-api').
 // ============================================================
-const SW_VERSION = '165-v2'
+const SW_VERSION = '165-v5' // selaras dengan VERSION di public/sw.js
 const API_CACHE = `${SW_VERSION}-api`
 const PAGE_CACHE = `${SW_VERSION}-pages`
 const STAMP_KEY = '165.offline.wiridian'

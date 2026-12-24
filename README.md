@@ -90,7 +90,7 @@
 
 | Ruang | Isi |
 |---|---|
-| **Wiridian & Bacaan** | Qasidah **Ibadallah Rijalallah** 13 bait (Arab + Latin + arti Indonesia + tafsir — **tanpa arti Sunda**, keputusan Founder 28 Nov 2026), **pemutar "Dengar Arti" beta** (narasi terjemahan 14 MP3 — lantunan Arab tidak pernah disintesis mesin), Nuril Anwar, wiridian TQN, dzikir harian — CMS-managed |
+| **Wiridian & Bacaan** | Qasidah **Ibadallah Rijalallah** 13 bait (Arab + Latin + arti Indonesia + tafsir — **tanpa arti Sunda**, keputusan Founder 28 Nov 2026), **terjemahan & arti hanya Bahasa Indonesia/Inggris** (lapisan bahasa lain ditarik — keputusan Founder, Des 2026), Nuril Anwar, wiridian TQN, dzikir harian — CMS-managed |
 | **Jadwal Sholat** | Jadwal & waktu sholat |
 | **Tasbih Digital** | Dzikir hitung dengan **total sepanjang waktu + riwayat 90 hari** (rata-rata 7 hari, hari terbaik, grafik 14 hari) |
 | **Akademi 165** | Kurikulum berjenjang 4 tahap (Ikhwan Baru → Murid Bacaan → Santri Sanad → Kurator Muda) + terminologi hidup (206 istilah) |
@@ -119,13 +119,9 @@
 
 ## Jalur Sanad TQN — Restorasi ber-sumber
 
-<div align="center">
+> **Catatan kejujuran (Des 2026):** diagram ringkasan `sanad-flow.svg` yang dulu tampil di bagian ini **dihapus dari README** per keputusan Founder — versi ringkasnya hanya menampilkan empat kartu jalur tanpa rantai lengkapnya, sehingga **menyesatkan**: terkesan sanad pendek/terpotong. Prinsip yang berlaku sekarang: **sanad hanya pernah ditampilkan UTUH — rangkaian #1 (Apex) sampai #39 (mursyid terminal) tidak boleh terpotong** — dan hanya lewat diagram lengkap di [**`/sanad`**](https://165.web.id/sanad) yang dirender dari data yang sama dengan poster cetak.
 
-<img src="assets/readme/sanad-flow.svg" alt="Alur jalur sanad TQN — dari puncak sanad hingga majelis pusat" width="100%"/>
-
-</div>
-
-Dari **Master Blueprint §3.4–3.5** yang didepositkan pendiri (baca verbatim di Ruang Dokumen) **plus deposit pendiri sesi 2026**, empat jalur transmisi TQN ke Nusantara tercatat dan tampil display-only dengan grade & sitasi — kini masing-masing punya halaman statis crawlable di **[`/sanad`](https://165.web.id/sanad)**:
+Dari **Master Blueprint §3.4–3.5** yang didepositkan pendiri (baca verbatim di Ruang Dokumen) **plus deposit pendiri sesi 2026**, empat jalur transmisi TQN ke Nusantara tercatat dan tampil display-only dengan grade & sitasi — masing-masing dirender utuh dari Apex (#1) turun ke mursyid terminal (#39a/#39b), tanpa pemotongan:
 
 | ID | Jalur | Halaman per-Abah |
 |---|---|---|
@@ -167,7 +163,7 @@ Rantai dirender dari mursyid terminal naik ke atas hingga Rasulullah ﷺ apa ada
 | Data | **Prisma ORM + SQLite** (`db/custom.db` ikut di-commit); snapshot statis `src/data/heritage-snapshot.json` sebagai jaring pengaman tanpa-DB; resolver runtime `src/lib/db.ts` menyalin DB ke `/tmp` di serverless agar CMS/admin hidup |
 | Server state | TanStack Query; state graf & entitas via API routes |
 | i18n | Mesin i18n mandiri (`useSyncExternalStore`), kamus kurasi + kamus AI per-bahasa ter-code-split |
-| PWA | Service worker v4, offline bacaan & audio, shortcut halaman sanad |
+| PWA | Service worker v5, offline bacaan, shortcut halaman sanad |
 | AI | `z-ai-web-dev-sdk` (backend-only) — Tanya 165 & pipeline terjemahan, dengan larangan keras anti-fabrikasi (sanad, ijazah, kutipan) |
 
 ---
@@ -245,9 +241,9 @@ Publikasi domain `165.web.id` serta pengumuman resmi tetap keputusan pendiri.
 ## Status Terbuka (jujur) — Open Status
 
 - **Tercatat:** 8 dokumen kanonik · **4 jalur sanad** (3 Blueprint + 1 deposit pendiri Karawang & Al-Bantani) · 91 entitas / 69 relasi / 14 sanadLinks · Manaqib lengkap · Rahasia Kitab Suci · 35 kisah ber-grade.
-- **Wiridian & Bacaan (CMS-managed):** qasidah Ibadallah Rijalallah 13 bait — Arab + Latin + arti Indonesia + tafsir (**arti Sunda dihapus per permintaan Founder, 28 Nov 2026**), Nuril Anwar, wiridian TQN, dzikir harian; **audio narasi arti beta** (14 MP3, lantunan Arab tidak pernah dibuat mesin — lafaz ibadah mengikuti majelis/ijazah).
-- **PWA offline (SW v4):** "Simpan untuk offline" di ruang Bacaan (cache API + halaman + audio), kartu pasang aplikasi 1 ketuk (Chromium/Android) + panduan iPhone, tasbih dengan riwayat 90 hari.
-- **Warisan nyata (beta):** Arsip Manuskrip (5 entri ber-badge tingkat bukti), Museum Digital (6 koleksi tayang + slot deposit jujur), Akademi 4 jenjang, Sertifikasi Kurator (arsip 165 — bukan ijazah thariqat), Peta Dunia Sanad (simpul barat → timur dari lapangan `place`).
+- **Wiridian & Bacaan (CMS-managed):** qasidah Ibadallah Rijalallah 13 bait — Arab + Latin + arti Indonesia + tafsir (**arti Sunda dihapus per permintaan Founder, 28 Nov 2026**), Nuril Anwar, wiridian TQN, dzikir harian. **Audio narasi arti sintesis (“Dengar Arti” beta, 14 MP3) ditarik seluruhnya per keputusan Founder, Des 2026** — pelafalan suara mesin dinilai banyak salah untuk teks ibadah; audio hanya akan kembali bila ada **rekaman asli majelis** (lantunan Arab tidak pernah dibuat mesin — lafaz ibadah mengikuti majelis/ijazah).
+- **PWA offline (SW v5):** "Simpan untuk offline" di ruang Bacaan (cache API + halaman), kartu pasang aplikasi 1 ketuk (Chromium/Android) + panduan iPhone, tasbih dengan riwayat 90 hari; cache audio lama dibersihkan otomatis dari perangkat pengguna.
+- **Warisan nyata (beta):** Arsip Manuskrip (5 entri ber-badge tingkat bukti), Museum Digital (5 koleksi tayang + slot deposit jujur), Akademi 4 jenjang, Sertifikasi Kurator (arsip 165 — bukan ijazah thariqat), Peta Dunia Sanad (simpul barat → timur dari lapangan `place`).
 - **Halaman sanad per-jalur (Des 2026):** `/sanad` + 3 halaman statis crawlable — Abah Haji Kaduparasi, Abah Karawanggana, Abah Anom Suryalaya.
 - **SEO:** 488 halaman entri SSG + 7 indeks; **sitemap 519 URL**; slug unik 100%; JSON-LD per kind; zero client JS di halaman entri.
 - **Roadmap 99: 99/99 hari terealisasi — nol item "Segera".**

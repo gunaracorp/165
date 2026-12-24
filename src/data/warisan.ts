@@ -5,13 +5,13 @@
 //  · Tidak ada koleksi yang dikarang. Entri manuskrip hanya merujuk benda
 //    yang SUDAH terdokumentasi di arsip situs (S1/S2, arsip bacaan CMS,
 //    diagram sanad) — sisanya slot "menunggu deposit" yang tampil jujur.
-//  · Museum digital memisahkan koleksi yang SUDAH TAYANG (bacaan, diagram,
-//    audio beta) dari kategori yang MENUNGGU DEPOSIT (fotografi, video,
-//    oral history) — angka nol tetap ditampilkan, tidak di-pads.
+//  · Museum digital memisahkan koleksi yang SUDAH TAYANG (bacaan, diagram)
+//    dari kategori yang MENUNGGU DEPOSIT (fotografi, video, audio rekaman
+//    majelis, oral history) — angka nol tetap ditampilkan, tidak di-pads.
 //  · Digitalisasi halaman asli (scan/foto manuskrip tua) menunggu unggahan
 //    koleksi majelis — slot /manuskrip/<id>/ hal.<n>.jpg disiapkan.
 
-export type Digitalisasi = 'teks' | 'diagram' | 'audio-beta' | 'menunggu'
+export type Digitalisasi = 'teks' | 'diagram' | 'menunggu'
 export type BuktiLevel = 'terdokumentasi' | 'tradisi-cetak' | 'menunggu-deposit'
 
 export interface ManuskripEntry {
@@ -61,9 +61,9 @@ export const MANUSKRIP_ENTRIES: ManuskripEntry[] = [
     tempat: 'Majelis TQN 165 · Karawang',
     era: 'Dilantunkan dalam wiridian majelis',
     bukti: 'terdokumentasi',
-    digitalisasi: 'audio-beta',
+    digitalisasi: 'teks',
     ruang: 'wiridian',
-    note: 'Teks Arab + Latin + arti Sunda/Indonesia + tafsir lengkap; narasi arti audio (beta) 14 berkas tersedia — lantunan asli majelis menunggu rekaman.',
+    note: 'Teks Arab + Latin + arti Indonesia + tafsir lengkap. Audio narasi arti sintesis ditarik seluruhnya per keputusan Founder (Des 2026 — pelafalan banyak salah); rekaman asli majelis menunggu deposit.',
   },
   {
     id: 'manaqib-al-ghauth',
@@ -111,7 +111,7 @@ export const MUSEUM_KOLEKSI: MuseumItem[] = [
     status: 'tayang',
     jumlah: '4 entri · qasidah 13 bait · Nuril Anwar · wiridian TQN · dzikir harian',
     ruang: 'wiridian',
-    note: 'Arab, Latin, arti Sunda & Indonesia, tafsir — tanpa database, tampil di mana pun situs di-deploy.',
+    note: 'Arab, Latin, arti Indonesia (qasidah Ibadallah — tanpa arti Sunda, keputusan Founder) & tafsir — tanpa database, tampil di mana pun situs di-deploy.',
   },
   {
     id: 'diagram-sanad',
@@ -121,15 +121,6 @@ export const MUSEUM_KOLEKSI: MuseumItem[] = [
     jumlah: '39 simpul · 3 jalur terminal · tafsir tiap simpul',
     ruang: 'trust',
     note: 'Konsiderasi ke-34 Syekh Khatib Sambas; tanggal hanya dari sumber biografi publik — sisanya ruang terbuka.',
-  },
-  {
-    id: 'audio-qasidah',
-    nama: 'Narasi Arti Qasidah (beta)',
-    jenis: 'Audio sintesis berlabel jujur',
-    status: 'tayang',
-    jumlah: '14 berkas (pengantar + 13 bait)',
-    ruang: 'wiridian',
-    note: 'Narasi arti untuk belajar makna — bukan lantunan majelis; slot rekaman asli tersedia.',
   },
   {
     id: 'peta-bahasa',
@@ -167,6 +158,5 @@ export const BUKTI_META: Record<BuktiLevel, { label: string; hue: string }> = {
 export const DIGITALISASI_META: Record<Digitalisasi, { label: string; hue: string }> = {
   teks: { label: 'Teks tayang', hue: 'text-emerald-700 dark:text-emerald-300 bg-emerald-500/10 border-emerald-500/25' },
   diagram: { label: 'Diagram tayang', hue: 'text-emerald-700 dark:text-emerald-300 bg-emerald-500/10 border-emerald-500/25' },
-  'audio-beta': { label: 'Audio beta', hue: 'text-violet-700 dark:text-violet-300 bg-violet-500/10 border-violet-500/25' },
   menunggu: { label: 'Menunggu scan', hue: 'text-muted-foreground bg-secondary border-border' },
 }

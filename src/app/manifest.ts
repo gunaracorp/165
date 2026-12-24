@@ -30,7 +30,7 @@ export default function manifest(): MetadataRoute.Manifest {
       {
         name: 'Bacaan Wiridian',
         short_name: 'Bacaan',
-        description: 'Qasidah Ibadallah Rijalallah, wiridian TQN & dzikir harian — Arab, Latin, arti Sunda, tafsir',
+        description: 'Qasidah Ibadallah Rijalallah, wiridian TQN & dzikir harian — Arab, Latin, arti Indonesia, tafsir',
         url: '/#wiridian',
       },
       {

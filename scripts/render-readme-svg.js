@@ -2,7 +2,7 @@
 const sharp = require('/home/z/my-project/node_modules/sharp');
 const fs = require('fs');
 
-const files = ['banner', 'sanad-flow', 'architecture', 'wave', 'divider'];
+const files = ['banner', 'architecture', 'wave', 'divider'];
 (async () => {
   fs.mkdirSync('/tmp/render-svg', { recursive: true });
   for (const f of files) {
