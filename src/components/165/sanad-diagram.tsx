@@ -38,7 +38,7 @@ const APEX = FLOW.filter((n) => n.kind === 'APEX')
 const RASUL = FLOW.filter((n) => n.kind === 'RASUL')
 const QADIRI_EARLY = FLOW.filter((n) => !n.kind && !n.founderOf && n.rank >= 4 && n.rank <= 17)
 const NAQSH_INSERT = byRank(22).filter((n) => n.founderOf === 'NAQSABANDIYAH')
-const QADIRI_LATE = FLOW.filter((n) => n.rank === 18 || n.rank === 19)
+const QADIRI_LATE = FLOW.filter((n) => n.rank >= 18 && n.rank <= 20)
 const SPINE_TAIL = FLOW.filter((n) => n.rank >= 21 && n.rank <= 33 && !n.kind && !n.founderOf)
 const SAMBAS = byRank(34)
 
@@ -259,8 +259,10 @@ export function SanadDiagram() {
         Merender pohon gabungan ketiga jalur tercatat: dari Apex (Allah SWT → Jibril AS → Rasulullah ﷺ) melalui punggung
         Qodiriah, penyisipan Naqsabandiah, titik konvergensi <strong>#34 Syekh Khatib Sambas</strong> (pendiri TQN),
         turun ke tiga jalur terminal — <strong>Karawang</strong>, <strong>Al-Bantani (Kaduparasi, Labuan)</strong>, dan{' '}
-        <strong>Suryalaya</strong>. Peringkat mengikuti daftar sumber S1 apa adanya (angka 20 dilewati; angka 22 dipakai
-        dua kali). Setiap simpul kini menyandang <strong>nama dalam huruf Arab</strong> — tulisan standar untuk para syekh
+        <strong>Suryalaya</strong>. Rantai kini <strong>UTUH 1→39</strong>: nomor 20 yang kosong pada daftar asli 2023
+        terisi atas arahan Founder 25-12-2026 (S10) — <strong>#20 Syekh Abdul Aziz bin Abdul Qodir Al-Jaelani</strong>,
+        putra &amp; khalifah penerus #19, silang-cek silsilah Qodiriah standar; angka 22 tetap dipakai dua kali, direkam
+        apa adanya. Setiap simpul menyandang <strong>nama dalam huruf Arab</strong> — tulisan standar untuk para syekh
         klasik dan transliterasi Arab untuk para syekh Nusantara — dan peta ditutup <strong>tafsir indah Arab–Indonesia</strong>{' '}
         tentang jiwa sanad.
       </p>
@@ -314,7 +316,7 @@ export function SanadDiagram() {
         id="sd-qadiriah"
         icon={Landmark}
         title="Punggung Qodiriah — Sayyidina Ali → Ahlul Bait → Para Syekh Baghdad"
-        subtitle="S1 #4 → #17 · tahun klasik dari riwayat biografi standar (S9)"
+        subtitle="S1 #4 → #20 · tahun klasik dari riwayat biografi standar (S9)"
       >
         <div className="mt-3.5 grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
           {QADIRI_EARLY.map((n) => (
@@ -322,7 +324,7 @@ export function SanadDiagram() {
           ))}
         </div>
         <FlowArrow />
-        <div className="grid gap-2.5 lg:grid-cols-2">
+        <div className="grid gap-2.5 lg:grid-cols-3">
           {QADIRI_LATE.map((n) => (
             <NodeChip key={n.key} node={n} tone={n.founderOf === 'QODIRIYAH' ? 'founder' : undefined} />
           ))}

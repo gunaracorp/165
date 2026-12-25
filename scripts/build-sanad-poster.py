@@ -4,7 +4,7 @@
 import json, html, os
 from pathlib import Path
 
-ROOT = Path('/home/z/my-project')
+ROOT = Path(__file__).resolve().parents[1]
 DATA = json.loads((ROOT / 'scripts' / 'sanad-data.json').read_text())
 
 FONT_DIR = ROOT / 'scripts' / 'fonts'
@@ -78,7 +78,7 @@ termA = DATA['terminalAlBantani']
 apex = [n for n in flow if n.get('kind') == 'APEX']
 rasul = [n for n in flow if n.get('kind') == 'RASUL']
 q_early = [n for n in flow if not n.get('kind') and not n.get('founderOf') and 4 <= n['rank'] <= 17]
-q_late = [n for n in flow if n['rank'] in (18, 19)]
+q_late = [n for n in flow if n['rank'] in (18, 19, 20)]
 naqsh = [n for n in flow if n['rank'] == 22 and n.get('founderOf') == 'NAQSABANDIYAH']
 tail = [n for n in flow if 21 <= n['rank'] <= 33 and not n.get('kind') and not n.get('founderOf')]
 sambas = [n for n in flow if n['rank'] == 34]
@@ -91,7 +91,7 @@ p1 = phase(1, 'Sumber segala sumber — Apex sanad', 'Peringkat S1 #1–#2 direk
 
 # fase 2 — qodiriah
 p2_body = grid(q_early) + arrow('melalui ribat Baghdad') + '<div class="row2">' + ''.join(chip(n, 'founder' if n.get('founderOf') else 'normal') for n in q_late) + '</div>'
-p2 = phase(2, 'Punggung Qodiriah — Sayyidina Ali → Ahlul Bait → para syekh Baghdad', 'S1 #4 → #19 · tahun klasik dari riwayat biografi standar (S9)', p2_body, '#8FB39F')
+p2 = phase(2, 'Punggung Qodiriah — Sayyidina Ali → Ahlul Bait → para syekh Baghdad', 'S1 #4 → #20 · tahun klasik dari riwayat biografi standar (S9)', p2_body, '#8FB39F')
 
 # fase 3 — naqsyabandi
 p3_body = ''.join(chip(n, 'founder') for n in naqsh)
@@ -280,12 +280,12 @@ page = f'''<!DOCTYPE html>
       <strong style="color:#E7C98F">Al-Bantani (Kaduparasi, Labuan)</strong> &#183;
       <strong style="color:#E7C98F">TQN Suryalaya</strong>. Nama lengkap + tahun terdokumentasi.</div>
     <div class="meta">
-      <span class="m-chip">34 simpul punggung (S1 #1&#8211;#34)</span>
+      <span class="m-chip">35 simpul punggung (S1 #1&#8211;#34 + #22b)</span>
       <span class="m-chip">Penyisipan Naqsabandiah (#22b)</span>
       <span class="m-chip">3 jalur terminal (#39a &#183; #39b &#183; ke-37)</span>
       <span class="m-chip">Tahun dari referensi publik terdokumentasi (S9)</span>
       <span class="m-chip">Nama Arab di setiap simpul &#183; tafsir Arab&#8211;Indonesia</span>
-      <span class="m-chip">Angka 20 dilewati &#183; 22 dipakai 2&#215; &#8212; apa adanya</span>
+      <span class="m-chip">Rantai UTUH 1&#8594;39 — nomor 20 terisi: Syekh Abdul Aziz (S10, arahan Founder 25-12-2026) &#183; 22 dipakai 2&#215; apa adanya</span>
     </div>
   </div>
 

@@ -713,7 +713,7 @@ const enrichments: Enrichment[] = [
   {
     globalId: '165-PERSON-000002',
     summary: 'Shaykh Abd al-Qadir al-Jilani (1077–1166), the Hanbali jurist and Sufi master born in Gilan (Persia) who settled and taught in Baghdad, accepted as the historical eponym of the Qadiriyya — one of the two parent currents of TQN. He is buried in Baghdad. Recorded from an encyclopedic reference corpus (165-SRC-000008); his position in the recorded S1 list (#19, numeral 20 skipped) is reproduced as-is — he is NOT asserted as a verified sanad node.',
-    summaryId: 'Syekh Abd al-Qadir al-Jilani (1077–1166), ulama Hanbali dan guru sufi kelahiran Gilan (Persia) yang mukim dan mengajar di Baghdad, diakui sebagai eponim sejarah Qadiriyya — salah satu induk TQN. Dimakamkan di Baghdad. Direkam dari korpus referensi ensiklopedis (165-SRC-000008); posisinya pada daftar S1 yang terekam (#19, angka 20 dilewati) direproduksi apa adanya — TIDAK ditegaskan sebagai simpul sanad terverifikasi.',
+    summaryId: 'Syekh Abd al-Qadir al-Jilani (1077–1166), ulama Hanbali dan guru sufi kelahiran Gilan (Persia) yang mukim dan mengajar di Baghdad, diakui sebagai eponim sejarah Qadiriyya — salah satu induk TQN. Dimakamkan di Baghdad. Direkam dari korpus referensi ensiklopedis (165-SRC-000008); posisinya pada daftar S1 yang terekam (#19; nomor 20 di bawahnya kini terisi — Syekh Abdul Aziz, putra & khalifah penerusnya — per arahan Founder 25-12-2026, S10) direproduksi apa adanya — TIDAK ditegaskan sebagai simpul sanad terverifikasi.',
     summaryAr: 'الإمام عبد القادر الجيلاني (١٠٧٧–١١٦٦م): الفقيه الحنبلي والشيخ الصوفي الغيلاني الذي استقر في بغداد وتصدّى للتعليم، وسمَّت الطريقة القادرية باسمه، ودفن في بغداد.',
     evidenceLevel: 'C',
     verificationStatus: 'DOCUMENTED',

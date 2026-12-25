@@ -9,9 +9,14 @@
 // "Silsilah TQN di Indonesia Yang Diakui Dunia (Mu'tabaroh)", compiled and
 // publicly posted by "Al Faqir Santri Angon Gugun Gunara" (the Founder of
 // 165, cf. 165-PERSON-000001) on 13-12-2023. The list is reproduced in its
-// original order and numbering, including its numbering quirks (the numeral
-// 20 is skipped; the numeral 22 appears twice). 165 does NOT silently fix
-// what its sources say.
+// original order and numbering. The original 2023 posting left the numeral
+// 20 empty; on 25-12-2026 the SAME author (the Founder) directed that rank
+// 20 be completed — #20 = Syekh Abdul Aziz bin Abdul Qodir Al-Jaelani,
+// putra & khalifah penerus #19 — recorded via S10 and cross-checked against
+// standard published Qodiriyah silsilahs. The chain now runs unbroken by
+// rank 1→39. The double use of the numeral 22 remains reproduced as-is.
+// 165 does NOT silently fix what its sources say — every change is a
+// RECORDED founder directive with its own source entry.
 //
 // The three jalur (transmission lines) recorded here are the ones directed
 // by the Founder for institutional recording:
@@ -50,7 +55,7 @@ export const SANAD_SOURCES: SanadSource[] = [
     date: '2023-12-13',
     evidenceLevel: 'B',
     verificationStatus: 'DOCUMENTED',
-    note: 'THE chain source. Numbered list 39→1 authored and publicly posted by the Founder of 165 ("Penyusun: Al Faqir Santri Angon Gugun Gunara", hashtags #TQN165). Recorded as founder communication — same evidence class as the Master Build Directive. Reproduced verbatim, including numbering quirks (numeral 20 skipped; numeral 22 used twice).',
+    note: 'THE chain source. Numbered list 39→1 authored and publicly posted by the Founder of 165 ("Penyusun: Al Faqir Santri Angon Gugun Gunara", hashtags #TQN165). Recorded as founder communication — same evidence class as the Master Build Directive. Reproduced verbatim. The original 2023 posting left the numeral 20 empty — completed per founder directive 25-12-2026 (see S10); the numeral 22 is still used twice, reproduced as-is.',
     dbEntity: '165-SRC-000003',
   },
   {
@@ -119,20 +124,30 @@ export const SANAD_SOURCES: SanadSource[] = [
     note: 'Published background on Syekh Abdul Karim al-Bantani (#35 in S1): mursyid TQN of 19th-century Banten; Wikipedia calls him the last mursyid to unite leadership of the whole TQN branch; NU Online profiles him as mursyid from Banten.',
   },
   {
+    id: 'S10',
+    title: 'Arahan Founder 25-12-2026: nomor 20 wajib ada + silsilah Qodiriah standar terpublikasi (silang-cek)',
+    publisher: 'Kominikasi langsung Founder 165 (Al Faqir Santri Angon Gugun Gunara) · silang-cek: Sabilus Salikin — "Silsilah Tarekat Qadiriyah" (alif.id) · dokumen silsilah TQN pesantren (antara lain PP Rhaudlotul Ulum Kencong)',
+    url: 'https://alif.id/buku-kita/sabilus-salikin-68-silsilah-tarekat-qadiriyah',
+    date: '2026-12-25',
+    evidenceLevel: 'B',
+    verificationStatus: 'DOCUMENTED',
+    note: 'Founder directive (25-12-2026): "harus ada nomor 20 — itu siapa?" — the author of S1 himself directed that the empty rank 20 of his own 2023 list be completed. Name recorded: SYEKH ABDUL AZIZ BIN ABDUL QODIR AL-JAELANI — putra & khalifah penerus #19 di Baghdad. On standard published Qodiriyah silsilahs (Sabilus Salikin; dokumen silsilah TQN pesantren) the name Abdul Aziz always appears in the immediate sequence between Abdul Qodir al-Jailani and Muhammad al-Hattaq. Same evidence class as S1: a recorded founder communication, cross-checked against public literature — never generated.',
+  },
+  {
     id: 'S9',
     title: 'Referensi biografi publik terdokumentasi — tanggal lahir/wafat (dates-only enrichment)',
     publisher: 'suryalaya.org (riwayat1, riwayat2) · Wikipedia (id) · NU Online Jabar · biografi komunitas tersilang',
     url: 'https://www.suryalaya.org/riwayat2.html',
     evidenceLevel: 'C',
     verificationStatus: 'DOCUMENTED',
-    note: 'DATES-ONLY source — it changes no chain position. Recorded dates: Abah Anom lahir 1 Januari 1915 di Suryalaya, wafat 5 September 2011 (suryalaya.org riwayat2 + Wikipedia id); Abah Sepuh lahir 1836 di Cicalung Sumedang, wafat 25 Januari 1956, pendiri Ponpes Suryalaya 5-9-1905 (suryalaya.org riwayat1 + NU Online); Tholhah bin Tholabuddin lahir ±1825 di Trusmi Weru Cirebon, wafat 1935 di Kalisapu (NU Online Jabar + komunitas); Khatib Sambas lahir 1803 (Shafar 1217 H) di Sambas, wafat 1875/1291 H menurut Wikipedia & akademik — catatan resmi Suryalaya (S2) menulis 1878; perbedaan direkam tanpa memutus; Abdul Karim al-Bantani lahir ±1830/1250 H di Lempuyang Tanara (Wikipedia id + NU Online), tahun wafatnya belum terdokumentasi publik spesifik; Asnawi Caringin lahir ±1850 (9-11-1850 per komunitas), wafat 15 Rabiul Awal 1356 H / 1937 di Caringin Labuan (Wikipedia id Asnawi al-Bantani); Mama Kadzim Asnawi lahir ±1912 di Menes, wafat ±1982 (biografi komunitas); Sukanta bin Salmin 1935/1356 H – 2015/1436 H (S4). Tahun syekh klasik & imam ahlul bait (perangkat #4–#19, #22b) dari riwayat biografi standar. Simpul tanpa tanggal = belum terdokumentasi publik — terbuka untuk deposit kolasi Level A.',
+    note: 'DATES-ONLY source — it changes no chain position. Recorded dates: Abah Anom lahir 1 Januari 1915 di Suryalaya, wafat 5 September 2011 (suryalaya.org riwayat2 + Wikipedia id); Abah Sepuh lahir 1836 di Cicalung Sumedang, wafat 25 Januari 1956, pendiri Ponpes Suryalaya 5-9-1905 (suryalaya.org riwayat1 + NU Online); Tholhah bin Tholabuddin lahir ±1825 di Trusmi Weru Cirebon, wafat 1935 di Kalisapu (NU Online Jabar + komunitas); Khatib Sambas lahir 1803 (Shafar 1217 H) di Sambas, wafat 1875/1291 H menurut Wikipedia & akademik — catatan resmi Suryalaya (S2) menulis 1878; perbedaan direkam tanpa memutus; Abdul Karim al-Bantani lahir ±1830/1250 H di Lempuyang Tanara (Wikipedia id + NU Online), tahun wafatnya belum terdokumentasi publik spesifik; Asnawi Caringin lahir ±1850 (9-11-1850 per komunitas), wafat 15 Rabiul Awal 1356 H / 1937 di Caringin Labuan (Wikipedia id Asnawi al-Bantani); Mama Kadzim Asnawi lahir ±1912 di Menes, wafat ±1982 (biografi komunitas); Sukanta bin Salmin 1935/1356 H – 2015/1436 H (S4). Tahun syekh klasik & imam ahlul bait (perangkat #4–#20, #22b) dari riwayat biografi standar — termasuk Abdul Aziz bin Abdul Qodir al-Jaelani (#20) wafat 602 H / ±1205–1206 M (18 Rabiul Akhir 602 H menurut biografi komunitas). Simpul tanpa tanggal = belum terdokumentasi publik — terbuka untuk deposit kolasi Level A.',
   },
 ]
 
 // ---------------- chain nodes (shared spine, 34 → 1) ----------------
 
 export type SanadNode = {
-  /** rank as printed in S1 (numeral 20 skipped, 22 used twice — reproduced as-is) */
+  /** rank as printed in S1 (20 completed per founder directive 25-12-2026 — S10; 22 used twice, reproduced as-is) */
   rank: number
   /** short key for stable rendering */
   key: string
@@ -182,9 +197,10 @@ const SPINE: SanadNode[] = [
   { rank: 25, key: 'waliyuddin', name: 'Syekh Waliyuddin', nameAr: 'وَلِيُّ الدِّينِ', sources: ['S1'] },
   { rank: 24, key: 'nurruddin', name: 'Syekh Nurruddin', nameAr: 'نُورُ الدِّينِ', sources: ['S1'] },
   { rank: 23, key: 'syaripuddin', name: 'Syekh Syaripuddin', nameAr: 'شَرِيفُ الدِّينِ', sources: ['S1'] },
-  { rank: 22, key: 'syamsuddin-2', name: 'Syekh Syamsuddin', nameAr: 'شَمْسُ الدِّينِ', sources: ['S1'], note: 'Angka 22 pertama dalam daftar sumber (angka 20 dilewati sumber).' },
+  { rank: 22, key: 'syamsuddin-2', name: 'Syekh Syamsuddin', nameAr: 'شَمْسُ الدِّينِ', sources: ['S1'], note: 'Angka 22 pertama dalam daftar sumber (angka 22 dipakai dua kali — direproduksi apa adanya).' },
   { rank: 21, key: 'muhammad-al-hattaq', name: 'Syekh Muhammad Al-Hattaq', nameAr: 'مُحَمَّدُ الحَتَّاقُ', sources: ['S1'] },
-  { rank: 19, key: 'abdul-qadir-al-jaelani', name: "Sultoni Al-Aulia'i Sayyidi Syekh Abdul Qodir Al-Jaelani", nameAr: 'مُحِيِّ الدِّينِ عَبْدُ القَادِرِ الجِيلَانِيُّ', place: 'Jilan, Persia / Baghdad', dates: '470–561 H / 1077–1166 M', role: 'Pendiri Qodiriah', founderOf: 'QODIRIYAH', sources: ['S1', 'S9'], note: 'Angka 20 dilewati oleh daftar sumber — direproduksi apa adanya. Murid dari #18.' },
+  { rank: 20, key: 'abdul-aziz-bin-jaelani', name: 'Syekh Abdul Aziz bin Abdul Qodir Al-Jaelani', nameAr: 'عَبْدُ العَزِيزِ بْنُ عَبْدِ القَادِرِ الجِيلَانِيُّ', place: 'Baghdad', dates: 'w. 602 H / ±1205–1206 M', role: 'Putra & khalifah penerus #19 — Qodiriah', sources: ['S1', 'S10', 'S9'], note: 'Ditambahkan 25-12-2026 atas arahan langsung Founder — penyusun daftar S1 sendiri: "harus ada nomor 20". Nama direkam dari silsilah Qodiriah standar terpublikasi (S10): pada urutan langsung setelah Abdul Qodir al-Jailani dan sebelum Muhammad al-Hattaq, silsilah-silsilah itu selalu mencatat Syekh Abdul Aziz — putra sulung & khalifah penerus al-Jailani di Baghdad. Wafat 602 H (S9, referensi biografi publik).' },
+  { rank: 19, key: 'abdul-qadir-al-jaelani', name: "Sultoni Al-Aulia'i Sayyidi Syekh Abdul Qodir Al-Jaelani", nameAr: 'مُحِيِّ الدِّينِ عَبْدُ القَادِرِ الجِيلَانِيُّ', place: 'Jilan, Persia / Baghdad', dates: '470–561 H / 1077–1166 M', role: 'Pendiri Qodiriah', founderOf: 'QODIRIYAH', sources: ['S1', 'S9'], note: 'Murid dari #18. Nomor 20 setelahnya (arus sanad turun ke murid) kini terisi: Syekh Abdul Aziz, putra & khalifah penerusnya — arahan Founder 25-12-2026 (S10).' },
   { rank: 18, key: 'abu-said-mubarak', name: "Syekh Abu Sa'id Mubarak Al-Majzumi", nameAr: 'أَبُو سَعِيدٍ مُبَارَكُ المَجْزُومِيُّ', place: 'Baghdad — ribat al-Muzaffariyyah', dates: 'w. ±1119 M (513 H)', sources: ['S1', 'S9'], note: 'Dalam literatur klasik dikenal sebagai Abu Sa\u2019id Mubarak al-Mukharrami (أبو سعيد المخرمي), pemegang ribat al-Muzaffariyyah di Baghdad — syaikh tempat Syekh Abdul Qadir al-Jilani menetap dan mengambil dzikir; penulisan Majzumi direkam apa adanya dari S1.' },
   { rank: 22, key: 'baha-udin-naqsyabandiyah', name: 'Syekh Muhammad Baha\'udin Al-Naqsyabandiyah', nameAr: 'مُحَمَّدُ بَهَاءُ الدِّينِ النَّقْشَبَنْدِيُّ', place: 'Qasr al-Arifan, dekat Bukhara', dates: '718–791 H / 1318–1389 M', role: 'Pendiri Naqsabandiyah', founderOf: 'NAQSABANDIYAH', sources: ['S1', 'S9'], note: 'Penyisipan jalur Naqsabandiyah: angka 22 dipakai ulang oleh daftar sumber — direproduksi apa adanya.' },
   { rank: 17, key: 'hasan-ali-karakhi', name: 'Syekh Hasan Ali Al-Karakhi', nameAr: 'حَسَنُ عَلِيٍّ الكَرَاخِيُّ', sources: ['S1'] },
@@ -331,9 +347,9 @@ export const SANAD_POLICY = {
   collationNoteId:
     'Kolasi formal (Level A) terbuka: surat ijazah, catatan talqin, manuskrip silsilah, dan kesaksian lisan dari pemegang jalur dapat didepositkan lewat alur contribute. Sampai saat itu setiap sanad memakai tingkat buktinya sekarang — tidak pernah melebihi langit-langitnya.',
   numberingNote:
-    'Faithful-reproduction note: the S1 source list skips the numeral 20 and uses the numeral 22 twice (once in the Qadiri spine, once for the founder of the Naqshbandiyya). 165 reproduces the list as recorded and does not silently renumber it.',
+    'Numbering note (updated 25-12-2026): the original S1 posting (2023) left the numeral 20 empty and used the numeral 22 twice. On 25-12-2026 the same author — the Founder — directed that rank 20 be completed: #20 = Syekh Abdul Aziz bin Abdul Qodir Al-Jaelani, putra & khalifah penerus #19 (S10, cross-checked against standard published Qodiriyah silsilahs). The chain now runs unbroken by rank 1→39; the double use of 22 remains recorded as-is. 165 never silently renumbers its sources — every change is a recorded directive.',
   numberingNoteId:
-    'Catatan reproduksi setia: daftar sumber S1 melewati angka 20 dan memakai angka 22 dua kali (sekali di tulang punggung Qodiriah, sekali untuk pendiri Naqsabandiyah). 165 mereproduksi daftar apa adanya dan tidak diam-diam menomorinya ulang.',
+    'Catatan penomoran (diperbarui 25-12-2026): daftar S1 asli (2023) membiarkan angka 20 kosong dan memakai angka 22 dua kali. Pada 25-12-2026 penulisnya sendiri — Founder — mengarahkan nomor 20 diisi: #20 = Syekh Abdul Aziz bin Abdul Qodir Al-Jaelani, putra & khalifah penerus #19 (S10, silang-cek silsilah Qodiriah standar terpublikasi). Rantai kini utuh 1→39 tanpa nomor kosong; pemakaian ganda angka 22 tetap terekam apa adanya. 165 tidak pernah menomori ulang sumbernya diam-diam — setiap perubahan adalah arahan yang terekam.',
   successornote:
     'Succession note: public records disagree about who (if anyone) continues after Abah Anom in the Suryalaya line. 165 records the disagreement without adjudicating it — no silsilah ke-38 is asserted here.',
   successorNoteId:

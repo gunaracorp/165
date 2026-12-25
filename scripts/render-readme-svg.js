@@ -1,12 +1,14 @@
 /* eslint-disable @typescript-eslint/no-require-imports */
-const sharp = require('/home/z/my-project/node_modules/sharp');
+const path = require('path');
+const sharp = require('sharp');
 const fs = require('fs');
 
-const files = ['banner', 'architecture', 'wave', 'divider'];
+const ROOT = path.resolve(__dirname, '..');
+const files = ['banner', 'sanad-full', 'architecture', 'wave', 'divider'];
 (async () => {
   fs.mkdirSync('/tmp/render-svg', { recursive: true });
   for (const f of files) {
-    const p = `/home/z/my-project/assets/readme/${f}.svg`;
+    const p = path.join(ROOT, 'assets', 'readme', `${f}.svg`);
     // XML validity check
     const s = fs.readFileSync(p, 'utf8');
     // basic sanity: balanced tags via sharp render attempt

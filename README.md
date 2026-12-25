@@ -104,7 +104,7 @@
 
 | Ruang | Isi |
 |---|---|
-| **Kejujuran / Trust** | Arsitektur kepercayaan: bukti A–F, status verifikasi, **Sanad Registry**, diagram sanad 39 simpul, **Peta Dunia Sanad**, **halaman sanad per-Abah**, kebijakan AI anti-fabrikasi |
+| **Kejujuran / Trust** | Arsitektur kepercayaan: bukti A–F, status verifikasi, **Sanad Registry**, diagram sanad utuh #1–#39 (nomor 20 terisi — S10), **Peta Dunia Sanad**, **halaman sanad per-Abah**, kebijakan AI anti-fabrikasi |
 | **Ruang Dokumen** | **8 dokumen kendali kanonik verbatim** (Master Control 000, Tata Kelola 007, Konstitusi Editorial 008, Kebijakan Sumber & Sitasi 009, Kebijakan Koreksi & Sengketa 010, Kebijakan Etika & Transparansi 011, Master Blueprint, Arsitektur Sistem) |
 | **Artikel / Blog** | Artikel terkurasi dari CMS |
 | **Kontribusi** | Alur kiriman publik → telaah dewan → publikasi (kontribusi ≠ publikasi) |
@@ -119,7 +119,13 @@
 
 ## Jalur Sanad TQN — Restorasi ber-sumber
 
-> **Catatan kejujuran (Des 2026):** diagram ringkasan `sanad-flow.svg` yang dulu tampil di bagian ini **dihapus dari README** per keputusan Founder — versi ringkasnya hanya menampilkan empat kartu jalur tanpa rantai lengkapnya, sehingga **menyesatkan**: terkesan sanad pendek/terpotong. Prinsip yang berlaku sekarang: **sanad hanya pernah ditampilkan UTUH — rangkaian #1 (Apex) sampai #39 (mursyid terminal) tidak boleh terpotong** — dan hanya lewat diagram lengkap di [**`/sanad`**](https://165.web.id/sanad) yang dirender dari data yang sama dengan poster cetak.
+<div align="center">
+
+<img src="assets/readme/sanad-full.svg" alt="Bagan sanad TQN utuh #1–#39 — nomor 20 Syekh Abdul Aziz bin Abdul Qodir Al-Jaelani" width="100%"/>
+
+</div>
+
+> **Catatan kejujuran (diperbarui 25-12-2026):** diagram ringkasan `sanad-flow.svg` yang dulu tampil di bagian ini **dihapus dari README** per keputusan Founder — versi ringkasnya hanya menampilkan empat kartu jalur tanpa rantai lengkapnya, sehingga **menyesatkan**: terkesan sanad pendek/terpotong. Penggantinya adalah **bagan full di atas** (`sanad-full.svg`) yang merender **seluruh rantai UTUH #1 (Apex) sampai #39 (mursyid terminal)** langsung dari data situs. Nomor 20 yang kosong pada daftar asli 2023 kini **TERISI** atas arahan Founder 25-12-2026 (sumber S10): **#20 = Syekh Abdul Aziz bin Abdul Qodir Al-Jaelani** — putra & khalifah penerus #19 — silang-cek silsilah Qodiriah standar terpublikasi; angka 22 tetap dipakai dua kali, direkam apa adanya. Diagram interaktif: [**`/sanad`**](https://165.web.id/sanad) · poster cetak: `public/diagrams/sanad-tqn-165.png` — semua dirender dari data yang sama.
 
 Dari **Master Blueprint §3.4–3.5** yang didepositkan pendiri (baca verbatim di Ruang Dokumen) **plus deposit pendiri sesi 2026**, empat jalur transmisi TQN ke Nusantara tercatat dan tampil display-only dengan grade & sitasi — masing-masing dirender utuh dari Apex (#1) turun ke mursyid terminal (#39a/#39b), tanpa pemotongan:
 

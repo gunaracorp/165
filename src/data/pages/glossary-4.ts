@@ -348,12 +348,12 @@ export const ENTRIES: PageEntry[] = [
     facts: [
       { label: 'Makna', value: 'Silsilah berarti rantai; deretan nama guru dan murid yang bersambung' },
       { label: 'Isi', value: 'Nama mursyid, guru-guru sebelumnya, hingga Rasulullah dan pangkal sumbernya' },
-      { label: 'Catatan 165', value: 'Daftar sumber menomori 39 ke 1; angka 20 dilewati dan angka 22 dipakai dua kali' },
+      { label: 'Catatan 165', value: 'Daftar sumber menomori 39 ke 1; nomor 20 kini terisi — Syekh Abdul Aziz bin Abdul Qodir Al-Jaelani (arahan Founder 25-12-2026) — dan angka 22 dipakai dua kali' },
       { label: 'Prinsip', value: 'Direproduksi apa adanya; tidak ada penomoran ulang diam-diam' },
     ],
     body: [
       { h: 'Makna dan isi', p: ['Silsilah berarti rantai: deretan nama yang menjelaskan siapa membimbing siapa, dari mursyid masa kini naik ke guru-guru sebelumnya hingga pangkal sumbernya. Dalam tarekat, silsilah menjadi peta keberlanjutan amalan dan identitas jalur. Ia juga dokumen: ditulis, disalin, dan disimpan dalam surat ijazah serta catatan majelis.'] },
-      { h: 'Cara 165 merekam', p: ['Sumber utama daftar silsilah di 165 menomori rantai dari 39 turun ke 1, dengan keanehan yang terekam apa adanya: angka 20 dilewati dan angka 22 dipakai dua kali. 165 tidak memperbaiki penomoran itu diam-diam, karena menyempurnakan sumber bukan tugas arsip. Tiga jalur transmisi ke Jawa tampil berdampingan beserta tingkat buktinya, dan perbedaan antar catatan ditampilkan tanpa diputus unggul mana satu.'] },
+      { h: 'Cara 165 merekam', p: ['Sumber utama daftar silsilah di 165 menomori rantai dari 39 turun ke 1. Daftar asli 2023 membiarkan angka 20 kosong dan memakai angka 22 dua kali. Pada 25-12-2026 penulis daftar itu sendiri — Founder — mengarahkan nomor 20 diisi: Syekh Abdul Aziz bin Abdul Qodir Al-Jaelani, putra dan khalifah penerus Syekh Abdul Qodir al-Jailani, sebagaimana selalu tercatat pada silsilah Qodiriah standar terpublikasi. Perubahan itu direkam sebagai arahan bersumber (S10), bukan penomoran ulang diam-diam; angka 22 yang dipakai dua kali tetap terekam apa adanya. Tiga jalur transmisi ke Jawa tampil berdampingan beserta tingkat buktinya, dan perbedaan antar catatan ditampilkan tanpa diputus unggul mana satu.'] },
       { h: 'Membaca silsilah di 165', p: ['Halaman peta sanad 165 menampilkan silsilah dalam bentuk yang bisa ditelusuri: dari mursyid terminal, naik melalui segmen Banten dan segmen Suryalaya, hingga tulang punggung bersama yang bertemu pada Syekh Ahmad Khatib Sambas. Setiap simpul membawa catatan sumber dan tingkat buktinya. Pembaca yang memegang ijazah keluarga dipersilakan mengecek kecocokannya dan mengurus deposit bila ada simpul yang belum terekam.'] },
     ],
     related: ['sanad', 'silsilah-mundur', 'ijazah', 'tarekat'],

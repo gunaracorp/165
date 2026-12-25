@@ -79,15 +79,15 @@ const GROUP_META: Record<string, { title: string; sub?: string }> = {
   },
   spine: {
     title: 'Punggung Bersama — guru-guru di Makkah & Baghdad (#33–#21)',
-    sub: 'Catatan reproduksi setia: daftar S1 melewati angka 20 — direproduksi apa adanya',
+    sub: 'Rantai kini utuh 1→39 — nomor 20 terisi (S10, arahan Founder 25-12-2026)',
   },
   naqsh: {
     title: 'Penyisipan Naqsabandiyah — Syekh Bahauddin Naqsyaband',
     sub: 'Angka 22 dipakai ulang oleh daftar sumber untuk pendiri Naqsabandiyah — apa adanya',
   },
   qodiriah: {
-    title: 'Pondasi Qodiriah — Syekh Abdul Qadir al-Jaelani & gurunya',
-    sub: '#19 murid #18 Abu Sa’id Mubarak al-Mukharrami — ribat al-Muzaffariyyah, Baghdad',
+    title: 'Pondasi Qodiriah — Syekh Abdul Qadir al-Jaelani, putra penerusnya & gurunya',
+    sub: '#20 Syekh Abdul Aziz bin Abdul Qodir Al-Jaelani (putra & khalifah penerus #19 — S10, arahan Founder 25-12-2026) · #19 murid #18 Abu Sa’id Mubarak al-Mukharrami — ribat al-Muzaffariyyah, Baghdad',
   },
   baghdad: { title: 'Punggung Sufi Baghdad — Junaid al-Baghdadi & para gurunya (#17–#11)' },
   ahlulbait: {
@@ -104,7 +104,7 @@ function spineGroup(node: SanadNode): string {
   if (node.rank === 34) return 'sambas'
   if (node.founderOf === 'NAQSABANDIYAH') return 'naqsh'
   if (node.rank >= 21 && node.rank <= 33) return 'spine'
-  if (node.rank === 18 || node.rank === 19) return 'qodiriah'
+  if (node.rank >= 18 && node.rank <= 20) return 'qodiriah'
   if (node.rank >= 11 && node.rank <= 17) return 'baghdad'
   if (node.rank >= 4 && node.rank <= 10) return 'ahlulbait'
   return 'apex'
